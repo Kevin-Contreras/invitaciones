@@ -14,7 +14,7 @@ function CountdownCard({ value, label, delay }: CountdownCardProps) {
   return (
     <Reveal delay={delay} direction="up">
       <motion.div
-        className="card-glass flex flex-col items-center justify-center gap-2 rounded-2xl px-4 py-6 min-w-[72px] sm:min-w-[90px]"
+        className="card-glass flex flex-col items-center justify-center gap-1 sm:gap-2 rounded-2xl px-2.5 py-4 sm:px-4 sm:py-6 min-w-[64px] xs:min-w-[72px] sm:min-w-[90px]"
         whileHover={{ y: -4, transition: { duration: 0.25 } }}
       >
         <motion.span
@@ -22,13 +22,13 @@ function CountdownCard({ value, label, delay }: CountdownCardProps) {
           initial={{ opacity: 0, y: -12, scale: 0.8 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.3, ease: [0.19, 1, 0.22, 1] }}
-          className="font-serif text-3xl font-bold tabular-nums gold-text sm:text-4xl"
+          className="font-serif text-2xl xs:text-3xl font-bold tabular-nums gold-text sm:text-4xl"
           aria-live="polite"
           aria-label={`${value} ${label}`}
         >
           {value}
         </motion.span>
-        <span className="font-sans text-xs uppercase tracking-widest text-[color:var(--text-muted)]">
+        <span className="font-sans text-[10px] sm:text-xs uppercase tracking-widest text-[color:var(--text-muted)]">
           {label}
         </span>
       </motion.div>

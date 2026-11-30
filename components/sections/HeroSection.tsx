@@ -50,7 +50,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1, delay: 0.5, ease: [0.19, 1, 0.22, 1] }}
-            className="gold-shimmer-text font-serif text-5xl font-bold leading-tight tracking-wide sm:text-6xl md:text-7xl lg:text-8xl"
+            className="gold-shimmer-text font-serif text-4xl font-bold leading-tight tracking-wide sm:text-6xl md:text-7xl lg:text-8xl px-2 break-words"
           >
             {quinceanera.fullName}
           </motion.h1>
