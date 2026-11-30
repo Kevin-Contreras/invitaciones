@@ -1,297 +1,84 @@
 "use client";
 
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { CheckCircle, Users } from "lucide-react";
-import { Input } from "@/components/ui/Input";
-import { Textarea } from "@/components/ui/Textarea";
-import { Button } from "@/components/ui/Button";
+import { motion } from "framer-motion";
+import { MessageCircle, Heart, Sparkles, Send } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
 import { AnimatedGradient } from "@/components/motion/AnimatedGradient";
-import { useRsvp } from "@/hooks/useRsvp";
-import { rsvpSchema } from "@/lib/validators";
-import { ATTENDANCE_OPTIONS, MAX_MESSAGE_LENGTH } from "@/lib/constants";
-import type { AttendanceStatus } from "@/types/invitation";
-import { cn } from "@/lib/utils";
-
-interface FormErrors {
-  name?: string;
-  attendance?: string;
-  guestCount?: string;
-  message?: string;
-}
+import { invitationData } from "@/data/invitation";
 
 export function RsvpSection() {
-  const { state, submit, reset } = useRsvp();
-  const [name, setName] = useState("");
-  const [attendance, setAttendance] = useState<AttendanceStatus>("attending");
-  const [guestCount, setGuestCount] = useState(1);
-  const [message, setMessage] = useState("");
-  const [errors, setErrors] = useState<FormErrors>({});
+  const { quinceanera } = invitationData;
 
-  function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    setErrors({});
+  const defaultWhatsappMessage = encodeURIComponent(
+    `¡Hola ${quinceanera.name}! ❄️✨\n` +
+    `Confirmo con mucha alegría mi asistencia a tus XV Años este 12 de diciembre de 2026.\n` +
+    `¡Nos vemos para celebrar este momento tan mágico juntos! 🎉👑`
+  );
 
-    const parsed = rsvpSchema.safeParse({ name, attendance, guestCount, message });
-    if (!parsed.success) {
-      const fe: FormErrors = {};
-      for (const issue of parsed.error.issues) {
-        const field = issue.path[0] as keyof FormErrors;
-        fe[field] = issue.message;
-      }
-      setErrors(fe);
-      return;
-    }
-
-    submit(parsed.data);
-  }
-
-  function handleReset() {
-    reset();
-    setName("");
-    setAttendance("attending");
-    setGuestCount(1);
-    setMessage("");
-    setErrors({});
-  }
-
-  const isLoading = state.status === "loading";
+  const whatsappUrl = `https://api.whatsapp.com/send?text=${defaultWhatsappMessage}`;
 
   return (
     <section
       id="rsvp"
       className="relative py-24 section-padding overflow-hidden"
-      aria-label="Confirmación de asistencia"
+      aria-label="Confirmación de asistencia por WhatsApp"
     >
       <AnimatedGradient className="z-0 opacity-50" />
 
       <div className="relative z-10 mx-auto max-w-2xl">
         <Reveal direction="up">
           <div className="mb-12 flex flex-col items-center gap-3 text-center">
-            <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Confirmación
+            <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)] flex items-center gap-1.5">
+              ❄ ¿Nos acompañas? ❄
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              RSVP
+              Confirmar Asistencia
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-sm text-balance">
-              Por favor confirma tu asistencia antes del{" "}
-              <strong className="text-[#38BDF8]">10 de Diciembre de 2026</strong>.
+              Tu presencia es muy importante para nosotros. Por favor confirma tu asistencia con anticipación.
             </p>
           </div>
         </Reveal>
 
         <Reveal delay={0.1} direction="up">
-          <div className="card-glass rounded-3xl p-8 border border-[#38BDF8]/20 shadow-[0_4px_32px_rgba(56,189,248,0.1)]">
-            <AnimatePresence mode="wait">
-              {state.status === "success" ? (
-                <motion.div
-                  key="success"
-                  initial={{ opacity: 0, scale: 0.9 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.9 }}
-                  transition={{ duration: 0.45, ease: [0.19, 1, 0.22, 1] }}
-                  className="flex flex-col items-center gap-5 py-8 text-center"
-                >
-                  <motion.div
-                    initial={{ scale: 0 }}
-                    animate={{ scale: 1 }}
-                    transition={{
-                      delay: 0.15,
-                      type: "spring",
-                      stiffness: 200,
-                      damping: 15,
-                    }}
-                    className="flex h-16 w-16 items-center justify-center rounded-full bg-[#38BDF8]/15"
-                  >
-                    <CheckCircle className="h-8 w-8 text-[#38BDF8]" />
-                  </motion.div>
-                  <div className="flex flex-col gap-1.5">
-                    <h3 className="font-serif text-xl font-semibold text-[color:var(--text-primary)]">
-                      ¡Muchas Gracias!
-                    </h3>
-                    <p className="font-sans text-sm text-[color:var(--text-secondary)]">
-                      Tu confirmación de asistencia ha sido registrada con éxito. ¡Me dará muchísima alegría verte en mis XV años!
-                    </p>
-                  </div>
-                  <div className="flex flex-wrap items-center justify-center gap-3 mt-2">
-                    <a
-                      href={`https://api.whatsapp.com/send?text=${encodeURIComponent(
-                        `¡Hola! Confirmo mi asistencia a los XV Años de Valeria.\nNombre: ${name}\nAsistencia: ${
-                          attendance === "attending"
-                            ? "Sí asistiré"
-                            : attendance === "not_attending"
-                            ? "No podré asistir"
-                            : "Tal vez asista"
-                        }${
-                          attendance === "attending"
-                            ? `\nInvitados: ${guestCount}`
-                            : ""
-                        }${message ? `\nMensaje: ${message}` : ""}`
-                      )}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-xs font-semibold text-white shadow-md hover:bg-emerald-500 transition-all duration-200"
-                    >
-                      Enviar copia por WhatsApp
-                    </a>
-                    <Button variant="outline" size="sm" onClick={handleReset}>
-                      Enviar otra respuesta
-                    </Button>
-                  </div>
-                </motion.div>
-              ) : (
-                <motion.form
-                  key="form"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
-                  onSubmit={handleSubmit}
-                  className="flex flex-col gap-6"
-                  noValidate
-                >
-                  <Input
-                    label="Nombre Completo"
-                    type="text"
-                    placeholder="Ingresa tu nombre y apellido"
-                    value={name}
-                    onChange={(e) => setName(e.target.value)}
-                    error={errors.name}
-                    required
-                    maxLength={80}
-                    autoComplete="name"
-                  />
+          <div className="card-glass rounded-3xl p-8 sm:p-12 border border-[#38BDF8]/20 shadow-[0_8px_32px_rgba(56,189,248,0.15)] flex flex-col items-center text-center gap-8">
+            <motion.div
+              initial={{ scale: 0.8, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              transition={{ duration: 0.5 }}
+              className="flex h-20 w-20 items-center justify-center rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 shadow-[0_0_24px_rgba(16,185,129,0.25)]"
+            >
+              <MessageCircle className="h-10 w-10" />
+            </motion.div>
 
-                  <fieldset>
-                    <legend className="mb-2 text-sm font-medium text-[color:var(--text-secondary)]">
-                      ¿Asistirás a mis XV años?{" "}
-                      <span className="text-[#38BDF8]" aria-label="obligatorio">
-                        *
-                      </span>
-                    </legend>
-                    <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
-                      {ATTENDANCE_OPTIONS.map((opt) => (
-                        <label
-                          key={opt.value}
-                          className={cn(
-                            "flex cursor-pointer items-center gap-3 rounded-xl border px-4 py-3 transition-all duration-200",
-                            "focus-within:ring-2 focus-within:ring-[#38BDF8]",
-                            attendance === opt.value
-                              ? "border-[#38BDF8] bg-[#38BDF8]/10"
-                              : "border-[color:var(--border-color)] hover:border-[#38BDF8]/40"
-                          )}
-                        >
-                          <input
-                            type="radio"
-                            name="attendance"
-                            value={opt.value}
-                            checked={attendance === opt.value}
-                            onChange={() => setAttendance(opt.value)}
-                            className="sr-only"
-                          />
-                          <span
-                            className={cn(
-                              "h-3.5 w-3.5 rounded-full border-2 flex items-center justify-center shrink-0",
-                              attendance === opt.value
-                                ? "border-[#38BDF8] bg-[#38BDF8]"
-                                : "border-[color:var(--border-color)]"
-                            )}
-                            aria-hidden
-                          >
-                            {attendance === opt.value && (
-                              <span className="h-1.5 w-1.5 rounded-full bg-[#082F49]" />
-                            )}
-                          </span>
-                          <span className="text-sm text-[color:var(--text-primary)]">
-                            {opt.label}
-                          </span>
-                        </label>
-                      ))}
-                    </div>
-                    {errors.attendance && (
-                      <p className="mt-1 text-xs text-red-500" role="alert">
-                        {errors.attendance}
-                      </p>
-                    )}
-                  </fieldset>
+            <div className="flex flex-col gap-3 max-w-md">
+              <h3 className="font-serif text-2xl font-bold text-[color:var(--text-primary)]">
+                Confirmación por WhatsApp
+              </h3>
+              <p className="font-sans text-sm text-[color:var(--text-secondary)] leading-relaxed">
+                Haz clic en el botón de abajo para enviar un mensaje directo y confirmar que nos acompañarás a vivir esta noche mágica de Frozen.
+              </p>
+            </div>
 
-                  {attendance === "attending" && (
-                    <div className="flex flex-col gap-1.5">
-                      <label
-                        htmlFor="guestCount"
-                        className="text-sm font-medium text-[color:var(--text-secondary)]"
-                      >
-                        <Users className="inline h-3.5 w-3.5 mr-1 text-[#38BDF8]" aria-hidden />
-                        Número de Invitados
-                      </label>
-                      <div className="flex items-center gap-3">
-                        <button
-                          type="button"
-                          onClick={() =>
-                            setGuestCount((v) => Math.max(1, v - 1))
-                          }
-                          className="flex h-10 w-10 items-center justify-center rounded-xl border border-[color:var(--border-color)] text-[color:var(--text-primary)] hover:border-[#38BDF8]/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
-                          aria-label="Disminuir número de invitados"
-                        >
-                          −
-                        </button>
-                        <span className="min-w-[2rem] text-center font-serif text-lg font-semibold text-[color:var(--text-primary)] tabular-nums">
-                          {guestCount}
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() =>
-                            setGuestCount((v) => Math.min(5, v + 1))
-                          }
-                          className="flex h-10 w-10 items-center justify-center rounded-xl border border-[color:var(--border-color)] text-[color:var(--text-primary)] hover:border-[#38BDF8]/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
-                          aria-label="Aumentar número de invitados"
-                        >
-                          +
-                        </button>
-                        <span className="text-xs text-[color:var(--text-muted)]">
-                          (máx. 5 personas)
-                        </span>
-                      </div>
-                      {errors.guestCount && (
-                        <p className="text-xs text-red-500" role="alert">
-                          {errors.guestCount}
-                        </p>
-                      )}
-                    </div>
-                  )}
+            <motion.a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              whileHover={{ scale: 1.05, boxShadow: "0 10px 30px rgba(16, 185, 129, 0.4)" }}
+              whileTap={{ scale: 0.96 }}
+              className="group relative inline-flex items-center justify-center gap-3 rounded-full bg-[#25D366] px-8 py-4 font-sans text-base font-semibold text-white shadow-[0_6px_24px_rgba(37,211,102,0.35)] transition-all duration-300"
+            >
+              <MessageCircle className="h-5 w-5 fill-current" />
+              <span>Confirmar por WhatsApp</span>
+              <Send className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </motion.a>
 
-                  <Textarea
-                    label="Mensaje o dedicatoria (opcional)"
-                    placeholder="Escribe un mensaje o felicitación para la quinceañera..."
-                    value={message}
-                    onChange={(e) => setMessage(e.target.value)}
-                    error={errors.message}
-                    rows={4}
-                    maxLength={MAX_MESSAGE_LENGTH}
-                    maxCount={MAX_MESSAGE_LENGTH}
-                    currentCount={message.length}
-                  />
-
-                  {state.status === "error" && (
-                    <p className="rounded-xl bg-red-500/10 px-4 py-3 text-sm text-red-400" role="alert">
-                      {state.message}
-                    </p>
-                  )}
-
-                  <Button
-                    type="submit"
-                    variant="gold"
-                    size="lg"
-                    loading={isLoading}
-                    className="w-full mt-1"
-                  >
-                    Confirmar Asistencia
-                  </Button>
-                </motion.form>
-              )}
-            </AnimatePresence>
+            <div className="flex items-center gap-2 pt-2 text-xs text-[color:var(--text-muted)]">
+              <Sparkles className="h-3.5 w-3.5 text-[#38BDF8]" />
+              <span>¡Esperamos contar con tu hermosa compañía!</span>
+              <Sparkles className="h-3.5 w-3.5 text-[#38BDF8]" />
+            </div>
           </div>
         </Reveal>
       </div>

@@ -1,41 +1,41 @@
 import type { InvitationData, QuinceañeraInfo } from "@/types/invitation";
 
 const quinceaneraData: QuinceañeraInfo = {
-  name: "Valeria",
-  fullName: "Valeria Contreras",
-  parents: "Roberto Contreras & Mariana Morales",
-  godparents: "Carlos Mendoza & Sofía Herrera",
+  name: "Perla María",
+  fullName: "Perla María",
+  parents: "Patricia Bernardo y Pedro Antonio Rodríguez",
+  godparents: "Familiares y Amigos",
   // Campos de compatibilidad
-  groom: "Valeria",
-  bride: "Valeria",
-  groomFull: "Valeria Contreras",
-  brideFull: "Valeria Contreras",
-  groomParents: "Roberto Contreras & Mariana Morales",
-  brideParents: "Carlos Mendoza & Sofía Herrera",
+  groom: "Perla María",
+  bride: "Perla María",
+  groomFull: "Perla María",
+  brideFull: "Perla María",
+  groomParents: "Patricia Bernardo y Pedro Antonio Rodríguez",
+  brideParents: "Patricia Bernardo y Pedro Antonio Rodríguez",
 };
 
 const misaEvent = {
   name: "Misa de Acción de Gracias",
-  date: "2026-12-20",
+  date: "2026-12-12",
   day: "Sábado",
-  time: "17:00 hrs",
-  venue: "Parroquia San Francisco de Asís",
-  address: "Av. Universidad No. 120",
-  city: "Ciudad de México",
-  mapsUrl: "https://maps.google.com/?q=Parroquia+San+Francisco+de+Asis",
-  mapsLabel: "Parroquia San Francisco de Asís",
+  time: "12:00 hrs (12:00 pm)",
+  venue: "Catedral Metropolitana",
+  address: "Centro Histórico",
+  city: "Guatemala",
+  mapsUrl: "https://maps.google.com/?q=Catedral+Metropolitana",
+  mapsLabel: "Catedral Metropolitana",
 };
 
 const recepcionEvent = {
-  name: "Recepción y Fiesta",
-  date: "2026-12-20",
+  name: "Recepción y Celebración",
+  date: "2026-12-12",
   day: "Sábado",
-  time: "19:30 hrs",
-  venue: "Salón de Eventos Las Palmas",
-  address: "Calzada de las Flores No. 450",
-  city: "Ciudad de México",
-  mapsUrl: "https://maps.google.com/?q=Salon+de+Eventos+Las+Palmas",
-  mapsLabel: "Salón de Eventos Las Palmas",
+  time: "13:00 a 18:00 hrs",
+  venue: "Salón de Eventos Puertas Viejas",
+  address: "Zona 2",
+  city: "Guatemala",
+  mapsUrl: "https://maps.google.com/?q=Salon+de+Eventos+Puertas+Viejas+Zona+2",
+  mapsLabel: "Salón de Eventos Puertas Viejas (Zona 2)",
 };
 
 export const invitationData: InvitationData = {
@@ -122,6 +122,6 @@ export const invitationData: InvitationData = {
       height: 1000,
     },
   ],
-  hashtag: "#MisXVAñosValeria",
+  hashtag: "#PerlaMariaFrozenXV",
   themeColor: "#38BDF8",
 };

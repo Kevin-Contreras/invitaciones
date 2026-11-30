@@ -10,14 +10,11 @@ interface NavItem {
 }
 
 const navItems: NavItem[] = [
-  { id: "hero", label: "Inicio" },
+  { id: "hero", label: "Inicio ❄" },
   { id: "countdown", label: "Cuenta Regresiva" },
-  { id: "event", label: "Evento" },
-  { id: "gallery", label: "Galería" },
-  { id: "story", label: "Historia" },
-  { id: "rsvp", label: "Confirmar (RSVP)" },
-  { id: "guestbook", label: "Libro de Visitas" },
-  { id: "gift", label: "Regalos" },
+  { id: "event", label: "Ubicación" },
+  { id: "gallery", label: "Fotos" },
+  { id: "rsvp", label: "Confirmar Asistencia" },
 ];
 
 export function FloatingNavigation() {

@@ -17,7 +17,7 @@ export function FooterSection() {
   async function handleShare() {
     const shareData = {
       title: `Mis XV Años — ${quinceanera.fullName}`,
-      text: `¡Estás cordialmente invitado(a) a celebrar mis XV años! Acompáñame este 20 de diciembre de 2026. ${hashtag}`,
+      text: `¡Estás cordialmente invitado(a) a celebrar mis XV años! Acompáñame este 12 de diciembre de 2026. ${hashtag}`,
       url: SITE_URL,
     };
 
@@ -119,9 +119,9 @@ export function FooterSection() {
             Agradezco a Dios por mis 15 años de vida y a ti por formar parte de mi camino. ¡Será un honor festejarlo juntos!
           </p>
           <div className="flex items-center gap-2 text-xs text-[color:var(--text-muted)]">
-            <span>Hecho con</span>
+            <span>❄ Hecho con magia</span>
             <Heart className="h-3 w-3 text-[#38BDF8]" aria-hidden />
-            <span>para una noche mágica</span>
+            <span>para una noche inolvidable ❄</span>
           </div>
           <p className="font-sans text-xs text-[color:var(--text-muted)]/60">
             © 2026 {quinceanera.fullName}

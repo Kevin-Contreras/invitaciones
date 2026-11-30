@@ -57,21 +57,13 @@ export function HeroSection() {
         </div>
 
         <Reveal delay={0.7} direction="up">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto my-2">
-            <div className="card-glass rounded-2xl p-4 border border-[#38BDF8]/20">
-              <span className="font-sans text-[11px] uppercase tracking-wider text-[color:var(--text-muted)] block mb-1">
-                Mis Padres
+          <div className="max-w-md mx-auto my-2">
+            <div className="card-glass rounded-2xl p-5 border border-[#38BDF8]/20">
+              <span className="font-sans text-[11px] uppercase tracking-wider text-[#38BDF8] block mb-1 font-semibold">
+                Mis Queridos Padres
               </span>
-              <p className="font-serif text-sm font-semibold text-[color:var(--text-primary)]">
+              <p className="font-serif text-base font-semibold text-[color:var(--text-primary)]">
                 {quinceanera.parents}
-              </p>
-            </div>
-            <div className="card-glass rounded-2xl p-4 border border-[#38BDF8]/20">
-              <span className="font-sans text-[11px] uppercase tracking-wider text-[color:var(--text-muted)] block mb-1">
-                Mis Padrinos
-              </span>
-              <p className="font-serif text-sm font-semibold text-[color:var(--text-primary)]">
-                {quinceanera.godparents}
               </p>
             </div>
           </div>
@@ -101,10 +93,10 @@ export function HeroSection() {
         <Reveal delay={1.1} direction="up">
           <div className="flex flex-col items-center gap-2 pt-2">
             <p className="font-serif text-base italic text-[color:var(--text-secondary)] max-w-md text-balance leading-relaxed">
-              &ldquo;Hay momentos en la vida que son irrepetibles, pero compartirlos con las personas que más quiero los hace mágicos e inolvidables.&rdquo;
+              &ldquo;Hay personas por las que vale la pena derretirse... Acompáñame a celebrar una noche mágica como de cuento de hadas.&rdquo;
             </p>
-            <p className="font-sans text-xs text-[color:var(--text-muted)]">
-              — {quinceanera.fullName}
+            <p className="font-sans text-xs text-[#38BDF8]">
+              ❄ {quinceanera.fullName} ❄
             </p>
           </div>
         </Reveal>

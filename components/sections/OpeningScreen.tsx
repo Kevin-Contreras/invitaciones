@@ -50,10 +50,13 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
               transition={{ duration: 0.8, delay: 0.2, ease: [0.19, 1, 0.22, 1] }}
               className="flex flex-col items-center gap-1"
             >
-              <span className="font-sans text-xs uppercase tracking-[0.35em] text-[#38BDF8] font-semibold">
-                Mis XV Años
+              <span className="font-sans text-xs uppercase tracking-[0.35em] text-[#38BDF8] font-semibold flex items-center gap-2">
+                ❄ Mis XV Años ❄
               </span>
-              <div className="gold-divider my-3 w-24" aria-hidden />
+              <p className="font-serif italic text-xs text-sky-200/80">
+                Una Noche Mágica en el Reino del Hielo
+              </p>
+              <div className="gold-divider my-3 w-28" aria-hidden />
             </motion.div>
 
             <motion.div
@@ -80,7 +83,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
               className="flex flex-col items-center gap-1"
             >
               <p className="font-sans text-sm text-[color:var(--text-muted)]">
-                {event.recepcion.day}, 20 de Diciembre de 2026
+                {event.recepcion.day}, 12 de Diciembre de 2026
               </p>
               <p className="font-sans text-sm text-[color:var(--text-muted)]">
                 {event.recepcion.venue} — {event.recepcion.city}
@@ -125,7 +128,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
                   transition={{ duration: 0.5 }}
                   aria-hidden
                 />
-                Abrir Invitación
+                Abrir Invitación Mágica ❄
               </motion.button>
             </motion.div>
           </div>

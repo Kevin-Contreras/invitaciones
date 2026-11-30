@@ -6,9 +6,7 @@ import { OpeningScreen } from "@/components/sections/OpeningScreen";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { CountdownSection } from "@/components/sections/CountdownSection";
 import { EventDetailsSection } from "@/components/sections/EventDetailsSection";
-import { StorySection } from "@/components/sections/StorySection";
 import { RsvpSection } from "@/components/sections/RsvpSection";
-import { GiftSection } from "@/components/sections/GiftSection";
 import { FooterSection } from "@/components/sections/FooterSection";
 import { FloatingNavigation } from "@/components/FloatingNavigation";
 import { MusicPlayer } from "@/components/MusicPlayer";
@@ -20,15 +18,7 @@ const GallerySection = dynamic(
     import("@/components/sections/GallerySection").then(
       (m) => m.GallerySection
     ),
-  { loading: () => <LoadingState message="Cargando galería..." className="py-24" /> }
-);
-
-const GuestbookSection = dynamic(
-  () =>
-    import("@/components/sections/GuestbookSection").then(
-      (m) => m.GuestbookSection
-    ),
-  { loading: () => <LoadingState message="Cargando libro de visitas..." className="py-24" /> }
+  { loading: () => <LoadingState message="Cargando fotos..." className="py-24" /> }
 );
 
 function useGuestNameFromUrl(): string {
@@ -65,24 +55,12 @@ export default function WeddingPage() {
             <EventDetailsSection />
             <Suspense
               fallback={
-                <LoadingState message="Memuat galeri..." className="py-24" />
+                <LoadingState message="Cargando fotos..." className="py-24" />
               }
             >
               <GallerySection />
             </Suspense>
-            <StorySection />
             <RsvpSection />
-            <Suspense
-              fallback={
-                <LoadingState
-                  message="Memuat buku tamu..."
-                  className="py-24"
-                />
-              }
-            >
-              <GuestbookSection />
-            </Suspense>
-            <GiftSection />
             <FooterSection />
           </main>
         </>

@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { useReducedMotionSafe } from "@/hooks/useReducedMotionSafe";
 
-interface Particle {
+interface Snowflake {
   id: number;
   x: number;
   y: number;
@@ -12,6 +12,7 @@ interface Particle {
   duration: number;
   delay: number;
   opacity: number;
+  symbol: string;
 }
 
 interface FloatingParticlesProps {
@@ -19,61 +20,62 @@ interface FloatingParticlesProps {
   className?: string;
 }
 
+const SNOW_SYMBOLS = ["❄", "❅", "❆", "✦", "•"];
+
 export function FloatingParticles({
-  count = 18,
+  count = 24,
   className,
 }: FloatingParticlesProps) {
   const prefersReduced = useReducedMotionSafe();
-  // Menggunakan useState agar render pertama di server/client bernilai sama (kosong)
-  const [particles, setParticles] = useState<Particle[]>([]);
+  const [snowflakes, setSnowflakes] = useState<Snowflake[]>([]);
 
   useEffect(() => {
-    // Generate angka acak strictly di sisi client setelah komponen mounted
     const generated = Array.from({ length: count }, (_, i) => ({
       id: i,
       x: Math.random() * 100,
       y: Math.random() * 100,
-      size: Math.random() * 3 + 1.5,
-      duration: Math.random() * 4 + 5,
-      delay: Math.random() * 4,
-      opacity: Math.random() * 0.4 + 0.15,
+      size: Math.random() * 14 + 10,
+      duration: Math.random() * 6 + 6,
+      delay: Math.random() * 5,
+      opacity: Math.random() * 0.5 + 0.3,
+      symbol: SNOW_SYMBOLS[Math.floor(Math.random() * SNOW_SYMBOLS.length)],
     }));
-    setParticles(generated);
+    setSnowflakes(generated);
   }, [count]);
 
   if (prefersReduced) return null;
-  
-  // Mencegah mismatch dengan tidak merender elemen sebelum state partikel terisi di client
-  if (particles.length === 0) return null;
+  if (snowflakes.length === 0) return null;
 
   return (
     <div
       className={`pointer-events-none absolute inset-0 overflow-hidden ${className ?? ""}`}
       aria-hidden
     >
-      {particles.map((p) => (
+      {snowflakes.map((s) => (
         <motion.div
-          key={p.id}
-          className="absolute rounded-full"
+          key={s.id}
+          className="absolute select-none font-serif text-sky-200 drop-shadow-[0_0_8px_rgba(56,189,248,0.7)]"
           style={{
-            left: `${p.x}%`,
-            top: `${p.y}%`,
-            width: p.size,
-            height: p.size,
-            background: `radial-gradient(circle, rgba(56,189,248,${p.opacity}) 0%, transparent 70%)`,
+            left: `${s.x}%`,
+            top: `${s.y}%`,
+            fontSize: `${s.size}px`,
+            opacity: s.opacity,
           }}
           animate={{
-            y: [-12, 12, -12],
-            opacity: [p.opacity * 0.5, p.opacity, p.opacity * 0.5],
-            scale: [0.8, 1.2, 0.8],
+            y: [-25, 25, -25],
+            x: [-15, 15, -15],
+            rotate: [0, 180, 360],
+            opacity: [s.opacity * 0.4, s.opacity, s.opacity * 0.4],
           }}
           transition={{
-            duration: p.duration,
-            delay: p.delay,
+            duration: s.duration,
+            delay: s.delay,
             repeat: Infinity,
             ease: "easeInOut",
           }}
-        />
+        >
+          {s.symbol}
+        </motion.div>
       ))}
     </div>
   );

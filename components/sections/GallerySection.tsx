@@ -69,13 +69,16 @@ export function GallerySection() {
       <div className="mx-auto max-w-6xl">
         <Reveal direction="up">
           <div className="mb-14 flex flex-col items-center gap-3 text-center">
-            <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Nuestros Recuerdos
+            <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)] flex items-center gap-1.5">
+              ❄ Momentos Inolvidables ❄
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
               Galería de Fotos
             </h2>
             <div className="gold-divider w-24" aria-hidden />
+            <p className="font-sans text-sm text-[color:var(--text-secondary)]">
+              Imágenes mágicas que capturan la alegría de mis quince años.
+            </p>
           </div>
         </Reveal>
 

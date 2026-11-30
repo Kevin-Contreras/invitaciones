@@ -90,15 +90,15 @@ export function EventDetailsSection() {
       <div className="relative z-10 mx-auto max-w-5xl">
         <Reveal direction="up">
           <div className="mb-14 flex flex-col items-center gap-3 text-center">
-            <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Dónde y Cuándo
+            <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)] flex items-center gap-1.5">
+              ❄ Dónde y Cuándo ❄
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Detalles del Evento
+              Ubicación y Celebración
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-md text-balance">
-              Acompáñame a dar gracias a Dios en la ceremonia y posteriormente a celebrar en una noche mágica e inolvidable.
+              Acompáñame a dar gracias a Dios en la ceremonia y posteriormente a celebrar en una noche mágica en nuestro reino de hielo.
             </p>
           </div>
         </Reveal>

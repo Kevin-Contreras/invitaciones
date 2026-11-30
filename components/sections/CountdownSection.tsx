@@ -53,15 +53,15 @@ export function CountdownSection() {
       <div className="mx-auto max-w-4xl">
         <Reveal direction="up">
           <div className="mb-12 flex flex-col items-center gap-3 text-center">
-            <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Rumbo a Mis XV Años
+            <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)] flex items-center gap-1.5">
+              ❄ Rumbo a una Noche Mágica de Hielo ❄
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
               Cuenta Regresiva
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)]">
-              Sábado, 20 de Diciembre de 2026
+              Sábado, 12 de Diciembre de 2026
             </p>
           </div>
         </Reveal>
