@@ -86,28 +86,28 @@ export const invitationData: InvitationData = {
   ],
   gallery: [
     {
-      src: "/images/gallery/perla-1.jpeg",
-      alt: "Perla María — Sesión Fotográfica XV Años 1",
-      width: 987,
-      height: 1594,
-    },
-    {
       src: "/images/gallery/perla-2.jpeg",
-      alt: "Perla María — Sesión Fotográfica XV Años 2",
+      alt: "Perla María — Infancia 1",
       width: 1113,
       height: 1414,
     },
     {
       src: "/images/gallery/perla-3.jpeg",
-      alt: "Perla María — Sesión Fotográfica XV Años 3",
+      alt: "Perla María — Infancia 2",
       width: 1092,
       height: 1440,
     },
     {
       src: "/images/gallery/perla-4.jpeg",
-      alt: "Perla María — Sesión Fotográfica XV Años 4",
+      alt: "Perla María — Creciendo",
       width: 1184,
       height: 1364,
+    },
+    {
+      src: "/images/gallery/perla-1.jpeg",
+      alt: "Perla María — Mis Quince Años",
+      width: 987,
+      height: 1594,
     },
   ],
   hashtag: "",
