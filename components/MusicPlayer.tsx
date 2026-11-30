@@ -12,41 +12,37 @@ interface MusicPlayerProps {
 }
 
 export function MusicPlayer({
-  src = "/audio/frozen-let-it-go.mp3",
-  autoPlay = false,
+  src = "/audio/vals-quinceanera.mp3",
+  autoPlay = true,
   className,
 }: MusicPlayerProps) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
-  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
 
-    const onCanPlay = () => {
-      setReady(true);
-      if (autoPlay && !playing) {
-        audio.volume = 0.5;
-        audio.loop = true;
-        audio.play().then(() => setPlaying(true)).catch(() => {});
-      }
-    };
-    const onEnded = () => setPlaying(false);
-
-    audio.addEventListener("canplaythrough", onCanPlay);
-    audio.addEventListener("ended", onEnded);
+    audio.volume = 0.55;
+    audio.loop = true;
 
     if (autoPlay) {
-      audio.volume = 0.5;
-      audio.loop = true;
-      audio.play().then(() => setPlaying(true)).catch(() => {});
+      const playPromise = audio.play();
+      if (playPromise !== undefined) {
+        playPromise
+          .then(() => setPlaying(true))
+          .catch(() => {
+            setPlaying(false);
+          });
+      }
     }
+
+    const onEnded = () => setPlaying(false);
+    audio.addEventListener("ended", onEnded);
     return () => {
-      audio.removeEventListener("canplaythrough", onCanPlay);
       audio.removeEventListener("ended", onEnded);
     };
-  }, []);
+  }, [autoPlay]);
 
   async function togglePlay() {
     const audio = audioRef.current;
@@ -57,7 +53,7 @@ export function MusicPlayer({
       setPlaying(false);
     } else {
       try {
-        audio.volume = 0.5;
+        audio.volume = 0.55;
         audio.loop = true;
         await audio.play();
         setPlaying(true);
@@ -69,49 +65,50 @@ export function MusicPlayer({
 
   return (
     <>
-      <audio ref={audioRef} src={src} preload="metadata" aria-hidden />
+      <audio ref={audioRef} src={src} preload="auto" aria-hidden />
       <motion.button
         onClick={togglePlay}
         className={cn(
-          "group relative flex h-10 w-10 items-center justify-center rounded-full",
-          "border border-[#38BDF8]/30 bg-[color:var(--card-bg)] backdrop-blur-sm",
-          "text-[#38BDF8] shadow-[0_2px_12px_rgba(56,189,248,0.15)]",
-          "transition-all duration-300 hover:border-[#38BDF8]/60 hover:shadow-[0_4px_20px_rgba(56,189,248,0.25)]",
-          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]",
+          "group relative flex h-11 w-11 items-center justify-center rounded-full",
+          "border border-sky-200 bg-white/90 text-[#0f2d48] shadow-[0_4px_16px_rgba(15,45,72,0.15)] backdrop-blur-md",
+          "transition-all duration-300 hover:bg-white hover:border-sky-300 hover:scale-105 active:scale-95",
+          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 cursor-pointer",
           className
         )}
-        aria-label={playing ? "Pausar música" : "Reproducir música de fondo"}
-        whileHover={{ scale: 1.08 }}
-        whileTap={{ scale: 0.93 }}
+        aria-label={playing ? "Pausar vals" : "Reproducir vals de quinceañera"}
+        whileHover={{ scale: 1.06 }}
+        whileTap={{ scale: 0.94 }}
         transition={{ duration: 0.15 }}
       >
         <AnimatePresence mode="wait" initial={false}>
           {playing ? (
-            <motion.span
+            <motion.div
               key="pause"
               initial={{ scale: 0, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0, opacity: 0 }}
               transition={{ duration: 0.2 }}
+              className="flex items-center justify-center"
             >
-              <Pause className="h-4 w-4" />
-            </motion.span>
+              <Pause className="h-4 w-4 text-[#0f2d48]" />
+            </motion.div>
           ) : (
-            <motion.span
+            <motion.div
               key="play"
               initial={{ scale: 0, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0, opacity: 0 }}
               transition={{ duration: 0.2 }}
+              className="flex items-center justify-center"
             >
-              <Music2 className="h-4 w-4" />
-            </motion.span>
+              <Music2 className="h-4 w-4 text-sky-600" />
+            </motion.div>
           )}
         </AnimatePresence>
 
         {playing && (
           <span
-            className="absolute inset-0 rounded-full animate-ping border border-[#38BDF8]/20"
+            className="absolute inset-0 rounded-full animate-ping border border-sky-400/30 pointer-events-none"
             aria-hidden
           />
         )}

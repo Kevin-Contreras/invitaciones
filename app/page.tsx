@@ -9,6 +9,7 @@ import { EventDetailsSection } from "@/components/sections/EventDetailsSection";
 import { RsvpSection } from "@/components/sections/RsvpSection";
 import { FooterSection } from "@/components/sections/FooterSection";
 import { FloatingNavigation } from "@/components/FloatingNavigation";
+import { MusicPlayer } from "@/components/MusicPlayer";
 import { LoadingState } from "@/components/ui/LoadingState";
 import { FloatingParticles } from "@/components/motion/FloatingParticles";
 
@@ -34,6 +35,11 @@ export default function WeddingPage() {
         <>
           {/* Copitos de nieve animados cayendo constantemente */}
           <FloatingParticles count={30} />
+
+          {/* Botón flotante para pausar o reproducir el vals */}
+          <div className="fixed top-4 right-4 z-40">
+            <MusicPlayer autoPlay={true} />
+          </div>
 
           <FloatingNavigation />
 
