@@ -53,25 +53,25 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE_URL,
-    title: "Mis XV Años — Valeria Contreras",
+    title: "Mis XV Años ❄ Perla María",
     description:
-      "Acompáñame a celebrar mis XV años en una noche mágica e inolvidable. Sábado 20 de diciembre de 2026.",
-    siteName: "Invitación XV Años Valeria",
+      "Acompáñame a celebrar mis XV años en una noche mágica con temática Frozen. Sábado 12 de diciembre de 2026.",
+    siteName: "Invitación XV Años Perla María",
     locale: "es_ES",
     images: [
       {
         url: `${SITE_URL}/images/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "Mis XV Años — Valeria Contreras",
+        alt: "Mis XV Años ❄ Perla María",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mis XV Años — Valeria Contreras",
+    title: "Mis XV Años ❄ Perla María",
     description:
-      "Te invito con gran cariño a celebrar mis XV años este 20 de diciembre de 2026.",
+      "Te invito con gran cariño a celebrar mis XV años este sábado 12 de diciembre de 2026.",
     images: [`${SITE_URL}/images/og-image.png`],
   },
 };
