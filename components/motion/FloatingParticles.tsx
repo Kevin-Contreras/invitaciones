@@ -29,10 +29,10 @@ export function FloatingParticles({
     const generated = Array.from({ length: count }, (_, i) => ({
       id: i,
       x: Math.random() * 100,
-      size: Math.random() * 18 + 20, // Más grandes (de 20px a 38px)
-      duration: Math.random() * 9 + 8, // Caída suave y tranquila
-      delay: Math.random() * 8,
-      opacity: Math.random() * 0.35 + 0.25, // Suaves para no opacar el fondo
+      size: Math.random() * 16 + 24, // Visibles y de buen tamaño (24px a 40px)
+      duration: Math.random() * 8 + 8, // Caída suave y tranquila
+      delay: Math.random() * 6,
+      opacity: Math.random() * 0.3 + 0.45, // Buen contraste visible sobre fondos celestes y blancos
       symbol: SNOW_SYMBOLS[Math.floor(Math.random() * SNOW_SYMBOLS.length)],
       drift: Math.random() * 50 - 25,
     }));
@@ -43,14 +43,13 @@ export function FloatingParticles({
 
   return (
     <div
-      // z-0 para que permanezca detrás de todo el contenido, tarjetas y textos
-      className={`pointer-events-none fixed inset-0 z-0 overflow-hidden ${className ?? ""}`}
+      className={`pointer-events-none fixed inset-0 overflow-hidden ${className ?? "z-0"}`}
       aria-hidden
     >
       {snowflakes.map((s) => (
         <motion.div
           key={s.id}
-          className="absolute select-none font-serif text-[#a8cde8]/70 drop-shadow-[0_0_10px_rgba(186,230,253,0.4)]"
+          className="absolute select-none font-serif text-[#3894d8] drop-shadow-[0_2px_8px_rgba(56,189,248,0.4)]"
           style={{
             left: `${s.x}vw`,
             fontSize: `${s.size}px`,

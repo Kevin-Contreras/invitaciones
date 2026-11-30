@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Sparkles } from "lucide-react";
+import { FloatingParticles } from "@/components/motion/FloatingParticles";
 
 interface OpeningEnvelopeProps {
   onOpen: () => void;
@@ -37,14 +38,13 @@ export function OpeningEnvelope({ onOpen }: OpeningEnvelopeProps) {
       role="dialog"
       aria-modal="true"
     >
-      {/* Destello suave y copos estéticos */}
+      {/* Destello suave de fondo */}
       <div className="absolute inset-0 pointer-events-none select-none overflow-hidden" aria-hidden>
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] sm:w-[550px] h-[350px] sm:h-[550px] bg-sky-200/35 rounded-full blur-3xl pointer-events-none" />
-        <span className="absolute top-8 left-6 text-3xl sm:text-4xl text-sky-300/40 font-serif">❄</span>
-        <span className="absolute bottom-16 left-8 text-2xl sm:text-3xl text-sky-300/35 font-serif">❆</span>
-        <span className="absolute top-10 right-6 text-3xl sm:text-4xl text-sky-300/40 font-serif">❄</span>
-        <span className="absolute bottom-20 right-8 text-2xl sm:text-3xl text-sky-300/35 font-serif">❆</span>
       </div>
+
+      {/* Copos de nieve animados cayendo también con el sobre */}
+      <FloatingParticles count={26} className="z-10" />
 
       {/* CONTENEDOR CENTRAL DEL SOBRE */}
       <div className="relative z-20 flex flex-col items-center w-full max-w-[420px] my-auto">
