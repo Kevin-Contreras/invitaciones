@@ -59,28 +59,23 @@ export function FooterSection() {
 
       <div className="relative z-10 mx-auto max-w-2xl flex flex-col items-center gap-10 text-center">
         <div className="flex flex-col items-center gap-2">
-          <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
+          <span className="font-sans text-xs uppercase tracking-[0.4em] text-[#0f2d48] font-bold">
             Con Mucho Cariño
           </span>
-          <div className="gold-divider w-16 my-2" aria-hidden />
-          <GoldShimmerText
-            text={quinceanera.fullName}
-            as="p"
-            size="xl"
-            className="leading-tight"
-          />
+          <div className="h-0.5 w-16 bg-[#0f2d48]/30 rounded-full my-2" aria-hidden />
+          <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-[#071927] drop-shadow-sm leading-tight">
+            {quinceanera.fullName}
+          </h2>
         </div>
 
-        <div className="flex flex-col items-center gap-3">
-          <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-xs">
+        <div className="flex flex-col items-center gap-4">
+          <p className="font-sans text-sm sm:text-base font-medium text-[#0f2d48] max-w-sm">
             Comparte esta invitación con tus familiares y seres queridos.
           </p>
-          <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
-            <Button
-              variant="outline"
-              size="md"
+          <motion.div whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}>
+            <button
               onClick={handleShare}
-              className="gap-2"
+              className="inline-flex items-center justify-center gap-2.5 rounded-2xl bg-[#0f2d48] px-7 py-3.5 text-xs font-semibold text-white shadow-lg hover:bg-[#1a4468] transition-all focus:outline-none cursor-pointer"
               aria-label="Compartir esta invitación"
             >
               <AnimatePresence mode="wait" initial={false}>
@@ -93,7 +88,7 @@ export function FooterSection() {
                     className="flex items-center gap-2"
                   >
                     <Check className="h-4 w-4 text-emerald-400" aria-hidden />
-                    ¡Enlace Copiado!
+                    <span>¡Enlace Copiado!</span>
                   </motion.span>
                 ) : (
                   <motion.span
@@ -104,25 +99,25 @@ export function FooterSection() {
                     className="flex items-center gap-2"
                   >
                     <Share2 className="h-4 w-4" aria-hidden />
-                    Compartir Invitación
+                    <span>Compartir Invitación</span>
                   </motion.span>
                 )}
               </AnimatePresence>
-            </Button>
+            </button>
           </motion.div>
         </div>
 
-        <div className="gold-divider w-full" aria-hidden />
+        <div className="h-px w-full bg-[#0f2d48]/20" aria-hidden />
 
         <div className="flex flex-col items-center gap-3">
-          <p className="font-sans text-xs text-[color:var(--text-muted)] leading-relaxed max-w-sm">
+          <p className="font-sans text-xs font-medium text-[#0f2d48]/90 leading-relaxed max-w-sm">
             Agradezco a Dios por mis 15 años de vida y a ti por formar parte de mi camino. ¡Será un honor festejarlo juntos!
           </p>
-          <div className="flex items-center gap-2 text-xs text-[color:var(--text-muted)]">
-            <Heart className="h-3.5 w-3.5 text-[#38BDF8]" aria-hidden />
+          <div className="flex items-center gap-2 text-xs font-semibold text-[#0f2d48]">
+            <Heart className="h-3.5 w-3.5 text-rose-500 fill-rose-500" aria-hidden />
             <span>Esperamos contar con tu valiosa presencia</span>
           </div>
-          <p className="font-sans text-xs text-[color:var(--text-muted)]/60">
+          <p className="font-sans text-[11px] font-medium text-[#0f2d48]/70">
             © 2026 {quinceanera.fullName}
           </p>
         </div>
