@@ -113,13 +113,13 @@ export function RsvpSection() {
                       ¡Muchas Gracias!
                     </h3>
                     <p className="font-sans text-sm text-[color:var(--text-secondary)]">
-                      Tu confirmación de asistencia ha sido registrada con éxito. ¡Nos dará mucho gusto compartir este momento contigo!
+                      Tu confirmación de asistencia ha sido registrada con éxito. ¡Me dará muchísima alegría verte en mis XV años!
                     </p>
                   </div>
                   <div className="flex flex-wrap items-center justify-center gap-3 mt-2">
                     <a
                       href={`https://api.whatsapp.com/send?text=${encodeURIComponent(
-                        `¡Hola! Confirmo mi asistencia a la boda de Arga & Nimas.\nNombre: ${name}\nAsistencia: ${
+                        `¡Hola! Confirmo mi asistencia a los XV Años de Valeria.\nNombre: ${name}\nAsistencia: ${
                           attendance === "attending"
                             ? "Sí asistiré"
                             : attendance === "not_attending"
@@ -166,7 +166,7 @@ export function RsvpSection() {
 
                   <fieldset>
                     <legend className="mb-2 text-sm font-medium text-[color:var(--text-secondary)]">
-                      ¿Asistirás a nuestra boda?{" "}
+                      ¿Asistirás a mis XV años?{" "}
                       <span className="text-[#D4AF37]" aria-label="obligatorio">
                         *
                       </span>
@@ -264,7 +264,7 @@ export function RsvpSection() {
 
                   <Textarea
                     label="Mensaje o dedicatoria (opcional)"
-                    placeholder="Escribe un mensaje o felicitación para los novios..."
+                    placeholder="Escribe un mensaje o felicitación para la quinceañera..."
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     error={errors.message}

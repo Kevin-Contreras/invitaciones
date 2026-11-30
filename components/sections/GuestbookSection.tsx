@@ -131,11 +131,11 @@ export function GuestbookSection() {
               Deseos y Felicitaciones
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Libro de Visitas
+              Libro de Recuerdos
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)]">
-              Déjanos tus mejores deseos y bendiciones para nuestra nueva vida juntos.
+              Déjame tus mejores deseos y bendiciones para esta nueva y hermosa etapa de mi vida.
             </p>
           </div>
         </Reveal>
@@ -196,7 +196,7 @@ export function GuestbookSection() {
 
                   <Textarea
                     label="Mensaje o Felicitación"
-                    placeholder="Escribe tus sinceros deseos para los novios..."
+                    placeholder="Escribe tus sinceros deseos para la quinceañera..."
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     error={errors.message}

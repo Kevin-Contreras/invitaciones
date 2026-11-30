@@ -102,7 +102,7 @@ export function StorySection() {
     <section
       id="story"
       className="relative py-24 section-padding overflow-hidden"
-      aria-label="Nuestra historia de amor"
+      aria-label="Mis 15 años de recuerdos"
     >
       <AnimatedGradient className="z-0 opacity-40" />
 
@@ -110,10 +110,10 @@ export function StorySection() {
         <Reveal direction="up">
           <div className="mb-14 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Nuestro Camino Juntos
+              Mi Historia
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Historia de Amor
+              15 Años de Recuerdos
             </h2>
             <div className="gold-divider w-24" aria-hidden />
           </div>

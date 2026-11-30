@@ -1,15 +1,25 @@
-export interface CoupleInfo {
-  groom: string;
-  bride: string;
-  groomFull: string;
-  brideFull: string;
-  groomParents: string;
-  brideParents: string;
+export interface QuinceañeraInfo {
+  name: string;
+  fullName: string;
+  parents: string;
+  godparents?: string;
+  // Campos de compatibilidad opcionales
+  groom?: string;
+  bride?: string;
+  groomFull?: string;
+  brideFull?: string;
+  groomParents?: string;
+  brideParents?: string;
 }
 
+export type CoupleInfo = QuinceañeraInfo;
+
 export interface EventInfo {
-  akad: EventDetail;
-  reception: EventDetail;
+  misa: EventDetail;
+  recepcion: EventDetail;
+  // compatibilidad
+  akad?: EventDetail;
+  reception?: EventDetail;
 }
 
 export interface EventDetail {
@@ -44,7 +54,8 @@ export interface GalleryImage {
 }
 
 export interface InvitationData {
-  couple: CoupleInfo;
+  quinceanera: QuinceañeraInfo;
+  couple: QuinceañeraInfo; // compatibilidad
   event: EventInfo;
   gift: GiftInfo;
   story: StoryItem[];

@@ -20,7 +20,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
     setTimeout(onOpen, 900);
   }
 
-  const { couple } = invitationData;
+  const { quinceanera, event } = invitationData;
 
   return (
     <AnimatePresence>
@@ -38,7 +38,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
           style={{ background: "var(--bg-primary)" }}
           role="dialog"
           aria-modal="true"
-          aria-label="Pantalla de apertura de la invitación"
+          aria-label="Pantalla de apertura de la invitación de XV años"
         >
           <AnimatedGradient className="z-0" />
           <FloatingParticles count={20} className="z-0" />
@@ -50,8 +50,8 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
               transition={{ duration: 0.8, delay: 0.2, ease: [0.19, 1, 0.22, 1] }}
               className="flex flex-col items-center gap-1"
             >
-              <span className="font-sans text-xs uppercase tracking-[0.3em] text-[color:var(--text-muted)]">
-                Nuestra Boda
+              <span className="font-sans text-xs uppercase tracking-[0.35em] text-[#D4AF37] font-semibold">
+                Mis XV Años
               </span>
               <div className="gold-divider my-3 w-24" aria-hidden />
             </motion.div>
@@ -60,28 +60,16 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.5, ease: [0.19, 1, 0.22, 1] }}
-              className="flex flex-col items-center gap-2"
+              className="flex flex-col items-center gap-3"
             >
+              <span className="font-serif text-xl sm:text-2xl italic text-[color:var(--text-secondary)]">
+                Festejando los XV de
+              </span>
               <GoldShimmerText
-                text={couple.groomFull}
+                text={quinceanera.fullName}
                 size="lg"
                 as="h1"
-                className="leading-tight"
-              />
-              <motion.span
-                initial={{ opacity: 0, scale: 0.8 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.9, duration: 0.4 }}
-                className="font-serif text-2xl italic text-[#D4AF37]/70"
-                aria-hidden
-              >
-                &
-              </motion.span>
-              <GoldShimmerText
-                text={couple.brideFull}
-                size="lg"
-                as="h1"
-                className="leading-tight"
+                className="leading-tight text-4xl sm:text-5xl md:text-6xl"
               />
             </motion.div>
 
@@ -92,10 +80,10 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
               className="flex flex-col items-center gap-1"
             >
               <p className="font-sans text-sm text-[color:var(--text-muted)]">
-                Sábado, 20 de Diciembre de 2026
+                {event.recepcion.day}, 20 de Diciembre de 2026
               </p>
               <p className="font-sans text-sm text-[color:var(--text-muted)]">
-                Grand Ballroom Nusantara, Ciudad de México
+                {event.recepcion.venue} — {event.recepcion.city}
               </p>
             </motion.div>
 

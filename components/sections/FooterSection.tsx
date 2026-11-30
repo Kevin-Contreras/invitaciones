@@ -12,12 +12,12 @@ import { copyToClipboard } from "@/lib/utils";
 
 export function FooterSection() {
   const [shared, setShared] = useState(false);
-  const { couple, hashtag } = invitationData;
+  const { quinceanera, hashtag } = invitationData;
 
   async function handleShare() {
     const shareData = {
-      title: `Boda de ${couple.groomFull} & ${couple.brideFull}`,
-      text: `¡Estás cordialmente invitado(a) a la boda de ${couple.groomFull} & ${couple.brideFull}! Acompáñanos este 20 de diciembre de 2026. ${hashtag}`,
+      title: `Mis XV Años — ${quinceanera.fullName}`,
+      text: `¡Estás cordialmente invitado(a) a celebrar mis XV años! Acompáñame este 20 de diciembre de 2026. ${hashtag}`,
       url: SITE_URL,
     };
 
@@ -57,11 +57,11 @@ export function FooterSection() {
       <div className="relative z-10 mx-auto max-w-2xl flex flex-col items-center gap-10 text-center">
         <div className="flex flex-col items-center gap-2">
           <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-            Con Amor
+            Con Mucho Cariño
           </span>
           <div className="gold-divider w-16 my-2" aria-hidden />
           <GoldShimmerText
-            text={`${couple.groomFull} & ${couple.brideFull}`}
+            text={quinceanera.fullName}
             as="p"
             size="xl"
             className="leading-tight"
@@ -116,15 +116,15 @@ export function FooterSection() {
 
         <div className="flex flex-col items-center gap-3">
           <p className="font-sans text-xs text-[color:var(--text-muted)] leading-relaxed max-w-sm">
-            Será un honor y una inmensa alegría contar con su distinguida presencia para celebrar juntos este día inolvidable.
+            Agradezco a Dios por mis 15 años de vida y a ti por formar parte de mi camino. ¡Será un honor festejarlo juntos!
           </p>
           <div className="flex items-center gap-2 text-xs text-[color:var(--text-muted)]">
             <span>Hecho con</span>
             <Heart className="h-3 w-3 text-[#D4AF37]" aria-hidden />
-            <span>para un día lleno de amor</span>
+            <span>para una noche mágica</span>
           </div>
           <p className="font-sans text-xs text-[color:var(--text-muted)]/60">
-            © 2026 {couple.groomFull} &amp; {couple.brideFull}
+            © 2026 {quinceanera.fullName}
           </p>
         </div>
       </div>

@@ -43,7 +43,7 @@ export function CountdownSection() {
     <section
       id="countdown"
       className="relative py-20 section-padding overflow-hidden"
-      aria-label="Cuenta regresiva para la boda"
+      aria-label="Cuenta regresiva para mis XV años"
     >
       <div className="absolute inset-0 pointer-events-none" aria-hidden>
         <div className="h-px w-full bg-gradient-to-r from-transparent via-[#D4AF37]/20 to-transparent" />
@@ -54,7 +54,7 @@ export function CountdownSection() {
         <Reveal direction="up">
           <div className="mb-12 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Rumbo a Nuestro Gran Día
+              Rumbo a Mis XV Años
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
               Cuenta Regresiva
@@ -70,10 +70,10 @@ export function CountdownSection() {
           <Reveal direction="up">
             <div className="text-center py-12">
               <p className="font-serif text-2xl italic text-[#D4AF37]">
-                ¡El gran día ha llegado!
+                ¡El gran día de mis XV años ha llegado!
               </p>
               <p className="mt-2 font-sans text-sm text-[color:var(--text-muted)]">
-                Gracias por su cariño, bendiciones y compañía.
+                Gracias de todo corazón por acompañarme y ser parte de este momento mágico.
               </p>
             </div>
           </Reveal>

@@ -20,21 +20,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Boda de Arga & Nimas — 20 de Diciembre de 2026",
+  title: "Mis XV Años — Valeria Contreras — 20 de Diciembre de 2026",
   description:
-    "Con gran alegría en nuestros corazones, te invitamos a celebrar y presenciar la unión matrimonial de Arga Pradipta & Nimas Dyah Ayu Lestari el sábado 20 de diciembre de 2026.",
+    "Te invito con gran alegría a celebrar mis XV años este sábado 20 de diciembre de 2026 en Ciudad de México.",
   keywords: [
-    "boda",
-    "matrimonio",
-    "wedding",
-    "Arga Pradipta",
-    "Nimas Dyah Ayu Lestari",
+    "XV años",
+    "quinceañera",
+    "mis quince",
+    "Valeria Contreras",
     "invitacion digital",
     "2026",
-    "#BodaArgaYNimas",
+    "#MisXVAñosValeria",
   ],
-  authors: [{ name: "Arga & Nimas" }],
-  creator: "Arga & Nimas",
+  authors: [{ name: "Valeria Contreras" }],
+  creator: "Valeria Contreras",
   metadataBase: new URL(SITE_URL),
   alternates: {
     canonical: SITE_URL,
@@ -53,25 +52,25 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE_URL,
-    title: "Boda de Arga & Nimas — 20 de Diciembre de 2026",
+    title: "Mis XV Años — Valeria Contreras",
     description:
-      "Te invitamos a celebrar y compartir este día tan especial con nosotros. Sábado 20 de diciembre de 2026.",
-    siteName: "Invitación de Boda Arga & Nimas",
+      "Acompáñame a celebrar mis XV años en una noche mágica e inolvidable. Sábado 20 de diciembre de 2026.",
+    siteName: "Invitación XV Años Valeria",
     locale: "es_ES",
     images: [
       {
         url: `${SITE_URL}/images/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "Boda de Arga Pradipta & Nimas Dyah Ayu Lestari",
+        alt: "Mis XV Años — Valeria Contreras",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Boda de Arga & Nimas — 20 de Diciembre de 2026",
+    title: "Mis XV Años — Valeria Contreras",
     description:
-      "Te invitamos a celebrar con nosotros nuestro matrimonio. Sábado 20 de diciembre de 2026.",
+      "Te invito con gran cariño a celebrar mis XV años este 20 de diciembre de 2026.",
     images: [`${SITE_URL}/images/og-image.png`],
   },
 };

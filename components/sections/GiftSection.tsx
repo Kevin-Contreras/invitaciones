@@ -133,11 +133,11 @@ export function GiftSection() {
               Mesa de Regalos
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Detalles y Regalos
+              Lluvia de Sobres
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-sm text-balance leading-relaxed">
-              Su presencia y cariño son nuestro mejor regalo. Si desean tener un detalle especial con nosotros para iniciar esta nueva etapa, ponemos a su disposición los siguientes datos:
+              Tu presencia y cariño son mi mayor alegría en este día tan especial. Si deseas tener un detalle conmigo para festejar mis quince años, contaremos con un buzón de lluvia de sobres en el salón o puedes realizar una transferencia:
             </p>
           </div>
         </Reveal>

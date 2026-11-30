@@ -12,15 +12,15 @@ interface GuestbookEntry {
 
 const defaultEntries: GuestbookEntry[] = [
   {
-    timestamp: "2026-11-20T10:00:00.000Z",
-    name: "Familia Morales",
-    message: "¡Muchas felicidades a los dos! Que su matrimonio esté colmado de amor, dicha y bendiciones.",
+    "timestamp": "2026-11-20T10:00:00.000Z",
+    "name": "Familia Morales",
+    "message": "¡Muchas felicidades en tus XV años, hermosa Valeria! Que Dios colme tu vida de bendiciones, salud y muchos éxitos."
   },
   {
-    timestamp: "2026-11-22T14:30:00.000Z",
-    name: "Andrea y Carlos",
-    message: "¡Qué emoción compartir este día tan especial con ustedes! Les deseamos toda la felicidad del mundo.",
-  },
+    "timestamp": "2026-11-22T14:30:00.000Z",
+    "name": "Andrea y Carlos",
+    "message": "¡Qué emoción verte cumplir tus 15 primaveras! Te deseamos una noche mágica e inolvidable. ¡A disfrutar al máximo!"
+  }
 ];
 
 let memoryEntries: GuestbookEntry[] = [...defaultEntries];

@@ -83,7 +83,7 @@ export function EventDetailsSection() {
     <section
       id="event"
       className="relative py-24 section-padding overflow-hidden"
-      aria-label="Detalles de los eventos"
+      aria-label="Detalles de los eventos de XV años"
     >
       <AnimatedGradient className="z-0 opacity-50" />
 
@@ -91,21 +91,21 @@ export function EventDetailsSection() {
         <Reveal direction="up">
           <div className="mb-14 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Información del Evento
+              Dónde y Cuándo
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Detalles de la Boda
+              Detalles del Evento
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-md text-balance">
-              Con inmensa alegría, queremos invitarte a ser parte de nuestra unión y bendición.
+              Acompáñame a dar gracias a Dios en la ceremonia y posteriormente a celebrar en una noche mágica e inolvidable.
             </p>
           </div>
         </Reveal>
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-          <EventCard detail={event.akad} delay={0.1} />
-          <EventCard detail={event.reception} delay={0.25} />
+          <EventCard detail={event.misa || event.akad!} delay={0.1} />
+          <EventCard detail={event.recepcion || event.reception!} delay={0.25} />
         </div>
       </div>
     </section>

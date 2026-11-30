@@ -8,13 +8,13 @@ import { Reveal } from "@/components/motion/Reveal";
 import { invitationData } from "@/data/invitation";
 
 export function HeroSection() {
-  const { couple, event, hashtag } = invitationData;
+  const { quinceanera, event, hashtag } = invitationData;
 
   return (
     <section
       id="hero"
       className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden py-24 section-padding"
-      aria-label="Nombre de los novios"
+      aria-label="Mis XV Años - Información Principal"
     >
       <AnimatedGradient className="z-0" />
       <FloatingParticles count={22} className="z-0" />
@@ -31,55 +31,65 @@ export function HeroSection() {
           transition={{ duration: 0.8, delay: 0.2, ease: [0.19, 1, 0.22, 1] }}
           className="flex flex-col items-center gap-3"
         >
-          <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-            Nuestra Boda
+          <span className="font-sans text-xs uppercase tracking-[0.4em] text-[#D4AF37] font-semibold">
+            Mis XV Años
           </span>
           <div className="gold-divider w-16" aria-hidden />
         </motion.div>
 
-        <div className="flex flex-col items-center gap-3">
-          <motion.h1
-            initial={{ opacity: 0, y: 40 }}
+        <div className="flex flex-col items-center gap-2">
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.1, delay: 0.4, ease: [0.19, 1, 0.22, 1] }}
-            className="gold-shimmer-text font-serif text-5xl font-bold leading-tight tracking-wide sm:text-6xl md:text-7xl lg:text-8xl"
+            transition={{ duration: 0.8, delay: 0.3 }}
+            className="font-serif text-2xl sm:text-3xl italic text-[color:var(--text-secondary)]"
           >
-            {couple.groomFull}
-          </motion.h1>
-
-          <motion.div
-            initial={{ opacity: 0, scale: 0.5 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, delay: 0.8 }}
-            className="ornament-line w-48"
-            aria-hidden
-          >
-            <span className="font-serif text-2xl italic text-[#D4AF37]">&</span>
-          </motion.div>
-
+            Celebramos los 15 de
+          </motion.p>
           <motion.h1
-            initial={{ opacity: 0, y: -40 }}
+            initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1, delay: 0.5, ease: [0.19, 1, 0.22, 1] }}
             className="gold-shimmer-text font-serif text-5xl font-bold leading-tight tracking-wide sm:text-6xl md:text-7xl lg:text-8xl"
           >
-            {couple.brideFull}
+            {quinceanera.fullName}
           </motion.h1>
         </div>
+
+        <Reveal delay={0.7} direction="up">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto my-2">
+            <div className="card-glass rounded-2xl p-4 border border-[#D4AF37]/15">
+              <span className="font-sans text-[11px] uppercase tracking-wider text-[color:var(--text-muted)] block mb-1">
+                Mis Padres
+              </span>
+              <p className="font-serif text-sm font-semibold text-[color:var(--text-primary)]">
+                {quinceanera.parents}
+              </p>
+            </div>
+            <div className="card-glass rounded-2xl p-4 border border-[#D4AF37]/15">
+              <span className="font-sans text-[11px] uppercase tracking-wider text-[color:var(--text-muted)] block mb-1">
+                Mis Padrinos
+              </span>
+              <p className="font-serif text-sm font-semibold text-[color:var(--text-primary)]">
+                {quinceanera.godparents}
+              </p>
+            </div>
+          </div>
+        </Reveal>
 
         <Reveal delay={0.9} direction="up">
           <div className="flex flex-col items-center gap-4">
             <div className="gold-divider w-32" aria-hidden />
             <div className="flex flex-col items-center gap-1.5">
               <p className="font-sans text-sm font-medium uppercase tracking-[0.25em] text-[#D4AF37]">
-                {event.akad.day}, {new Date(event.akad.date).toLocaleDateString("es-ES", {
+                {event.recepcion.day}, {new Date(event.recepcion.date).toLocaleDateString("es-ES", {
                   day: "numeric",
                   month: "long",
                   year: "numeric",
                 })}
               </p>
               <p className="font-sans text-sm text-[color:var(--text-muted)]">
-                {event.akad.venue} — {event.akad.city}
+                {event.recepcion.venue} — {event.recepcion.city}
               </p>
             </div>
             <p className="font-sans text-xs text-[color:var(--text-muted)] tracking-wider">
@@ -89,12 +99,12 @@ export function HeroSection() {
         </Reveal>
 
         <Reveal delay={1.1} direction="up">
-          <div className="flex flex-col items-center gap-2 pt-4">
-            <p className="font-serif text-base italic text-[color:var(--text-secondary)] max-w-sm text-balance leading-relaxed">
-              &ldquo;El amor no se mira, se siente, y aún más cuando compartes la vida con la persona indicada. Caminar juntos es nuestro mayor anhelo.&rdquo;
+          <div className="flex flex-col items-center gap-2 pt-2">
+            <p className="font-serif text-base italic text-[color:var(--text-secondary)] max-w-md text-balance leading-relaxed">
+              &ldquo;Hay momentos en la vida que son irrepetibles, pero compartirlos con las personas que más quiero los hace mágicos e inolvidables.&rdquo;
             </p>
             <p className="font-sans text-xs text-[color:var(--text-muted)]">
-              — Arga &amp; Nimas
+              — {quinceanera.fullName}
             </p>
           </div>
         </Reveal>
