@@ -1,7 +1,8 @@
 "use client";
 
-import { Suspense } from "react";
+import { useState, Suspense } from "react";
 import dynamic from "next/dynamic";
+import { OpeningEnvelope } from "@/components/sections/OpeningEnvelope";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { CountdownSection } from "@/components/sections/CountdownSection";
 import { EventDetailsSection } from "@/components/sections/EventDetailsSection";
@@ -22,32 +23,43 @@ const GallerySection = dynamic(
 );
 
 export default function WeddingPage() {
+  const [opened, setOpened] = useState(false);
+
   return (
     <>
-      {/* Copitos de nieve animados flotando constantemente */}
-      <FloatingParticles count={30} />
+      {/* Portada elegante con el sobre sellado. Al tocarlo, se abre la solapa y entra directo */}
+      {!opened && (
+        <OpeningEnvelope onOpen={() => setOpened(true)} />
+      )}
 
-      <div className="fixed top-4 right-4 z-40 flex items-center gap-2">
-        <MusicPlayer />
-        <ThemeToggle />
-      </div>
+      {opened && (
+        <>
+          {/* Copitos de nieve animados cayendo constantemente */}
+          <FloatingParticles count={30} />
 
-      <FloatingNavigation />
+          <div className="fixed top-4 right-4 z-40 flex items-center gap-2">
+            <MusicPlayer />
+            <ThemeToggle />
+          </div>
 
-      <main id="main-content" tabIndex={-1}>
-        <HeroSection />
-        <CountdownSection />
-        <EventDetailsSection />
-        <Suspense
-          fallback={
-            <LoadingState message="Cargando fotos..." className="py-24" />
-          }
-        >
-          <GallerySection />
-        </Suspense>
-        <RsvpSection />
-        <FooterSection />
-      </main>
+          <FloatingNavigation />
+
+          <main id="main-content" tabIndex={-1}>
+            <HeroSection />
+            <CountdownSection />
+            <EventDetailsSection />
+            <Suspense
+              fallback={
+                <LoadingState message="Cargando fotos..." className="py-24" />
+              }
+            >
+              <GallerySection />
+            </Suspense>
+            <RsvpSection />
+            <FooterSection />
+          </main>
+        </>
+      )}
     </>
   );
 }
