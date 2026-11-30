@@ -14,7 +14,7 @@ export function HeroSection() {
     <section
       id="hero"
       className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden py-24 section-padding"
-      aria-label="Nama pasangan pengantin"
+      aria-label="Nombre de los novios"
     >
       <AnimatedGradient className="z-0" />
       <FloatingParticles count={22} className="z-0" />
@@ -32,7 +32,7 @@ export function HeroSection() {
           className="flex flex-col items-center gap-3"
         >
           <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-            The Wedding Of
+            Nuestra Boda
           </span>
           <div className="gold-divider w-16" aria-hidden />
         </motion.div>
@@ -72,7 +72,7 @@ export function HeroSection() {
             <div className="gold-divider w-32" aria-hidden />
             <div className="flex flex-col items-center gap-1.5">
               <p className="font-sans text-sm font-medium uppercase tracking-[0.25em] text-[#D4AF37]">
-                {event.akad.day}, {new Date(event.akad.date).toLocaleDateString("id-ID", {
+                {event.akad.day}, {new Date(event.akad.date).toLocaleDateString("es-ES", {
                   day: "numeric",
                   month: "long",
                   year: "numeric",
@@ -91,12 +91,10 @@ export function HeroSection() {
         <Reveal delay={1.1} direction="up">
           <div className="flex flex-col items-center gap-2 pt-4">
             <p className="font-serif text-base italic text-[color:var(--text-secondary)] max-w-sm text-balance leading-relaxed">
-              &ldquo;Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan
-              untukmu isteri-isteri dari jenismu sendiri, supaya kamu cenderung
-              dan merasa tenteram kepadanya.&rdquo;
+              &ldquo;El amor no se mira, se siente, y aún más cuando compartes la vida con la persona indicada. Caminar juntos es nuestro mayor anhelo.&rdquo;
             </p>
             <p className="font-sans text-xs text-[color:var(--text-muted)]">
-              — QS. Ar-Rum: 21
+              — Arga &amp; Nimas
             </p>
           </div>
         </Reveal>

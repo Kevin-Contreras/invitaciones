@@ -10,7 +10,7 @@ interface EventCardProps {
 }
 
 function EventCard({ detail, delay = 0 }: EventCardProps) {
-  const displayDate = new Date(detail.date).toLocaleDateString("id-ID", {
+  const displayDate = new Date(detail.date).toLocaleDateString("es-ES", {
     weekday: "long",
     day: "numeric",
     month: "long",
@@ -34,7 +34,7 @@ function EventCard({ detail, delay = 0 }: EventCardProps) {
           <div className="flex items-start gap-3">
             <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#D4AF37]" aria-hidden />
             <div>
-              <p className="font-sans text-sm text-[color:var(--text-primary)]">
+              <p className="font-sans text-sm text-[color:var(--text-primary)] capitalize">
                 {displayDate}
               </p>
             </div>
@@ -65,10 +65,10 @@ function EventCard({ detail, delay = 0 }: EventCardProps) {
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-xl border border-[#D4AF37]/40 px-5 py-3 text-sm font-medium text-[#D4AF37] transition-all duration-300 hover:bg-[#D4AF37]/10 hover:border-[#D4AF37]/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] w-fit"
-          aria-label={`Buka ${detail.mapsLabel} di Google Maps`}
+          aria-label={`Ver ${detail.mapsLabel} en Google Maps`}
         >
           <MapPin className="h-3.5 w-3.5" aria-hidden />
-          Buka Google Maps
+          Ver en Google Maps
           <ExternalLink className="h-3 w-3 opacity-60" aria-hidden />
         </a>
       </article>
@@ -83,7 +83,7 @@ export function EventDetailsSection() {
     <section
       id="event"
       className="relative py-24 section-padding overflow-hidden"
-      aria-label="Detail acara pernikahan"
+      aria-label="Detalles de los eventos"
     >
       <AnimatedGradient className="z-0 opacity-50" />
 
@@ -91,15 +91,14 @@ export function EventDetailsSection() {
         <Reveal direction="up">
           <div className="mb-14 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Informasi Acara
+              Información del Evento
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Detail Pernikahan
+              Detalles de la Boda
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-md text-balance">
-              Dengan penuh kebahagiaan, kami mengundang Anda untuk hadir dan
-              memberikan doa restu.
+              Con inmensa alegría, queremos invitarte a ser parte de nuestra unión y bendición.
             </p>
           </div>
         </Reveal>

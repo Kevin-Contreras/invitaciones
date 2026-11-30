@@ -20,18 +20,18 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Pernikahan Arga & Nimas — 20 Desember 2026",
+  title: "Boda de Arga & Nimas — 20 de Diciembre de 2026",
   description:
-    "Dengan penuh kebahagiaan, kami mengundang Anda untuk menyaksikan dan memberikan doa restu atas pernikahan Arga Pradipta & Nimas Dyah Ayu Lestari pada Sabtu, 20 Desember 2026 di Grand Ballroom Nusantara, Yogyakarta.",
+    "Con gran alegría en nuestros corazones, te invitamos a celebrar y presenciar la unión matrimonial de Arga Pradipta & Nimas Dyah Ayu Lestari el sábado 20 de diciembre de 2026.",
   keywords: [
-    "pernikahan",
+    "boda",
+    "matrimonio",
     "wedding",
     "Arga Pradipta",
     "Nimas Dyah Ayu Lestari",
-    "undangan digital",
-    "Yogyakarta",
+    "invitacion digital",
     "2026",
-    "#ArgaNimas2026",
+    "#BodaArgaYNimas",
   ],
   authors: [{ name: "Arga & Nimas" }],
   creator: "Arga & Nimas",
@@ -53,25 +53,25 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE_URL,
-    title: "Pernikahan Arga & Nimas — 20 Desember 2026",
+    title: "Boda de Arga & Nimas — 20 de Diciembre de 2026",
     description:
-      "Kami mengundang Anda untuk menyaksikan dan memberikan doa restu atas pernikahan kami. Sabtu, 20 Desember 2026, Grand Ballroom Nusantara, Yogyakarta.",
-    siteName: "Undangan Pernikahan Arga & Nimas",
-    locale: "id_ID",
+      "Te invitamos a celebrar y compartir este día tan especial con nosotros. Sábado 20 de diciembre de 2026.",
+    siteName: "Invitación de Boda Arga & Nimas",
+    locale: "es_ES",
     images: [
       {
         url: `${SITE_URL}/images/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "Pernikahan Arga Pradipta & Nimas Dyah Ayu Lestari",
+        alt: "Boda de Arga Pradipta & Nimas Dyah Ayu Lestari",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pernikahan Arga & Nimas — 20 Desember 2026",
+    title: "Boda de Arga & Nimas — 20 de Diciembre de 2026",
     description:
-      "Kami mengundang Anda untuk menyaksikan momen bahagia kami. Sabtu, 20 Desember 2026, Yogyakarta.",
+      "Te invitamos a celebrar con nosotros nuestro matrimonio. Sábado 20 de diciembre de 2026.",
     images: [`${SITE_URL}/images/og-image.png`],
   },
 };
@@ -93,7 +93,7 @@ export default function RootLayout({
 }) {
   return (
     <html
-      lang="id"
+      lang="es"
       className={`${playfair.variable} ${inter.variable}`}
       suppressHydrationWarning
     >

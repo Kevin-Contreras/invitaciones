@@ -47,7 +47,7 @@ function Lightbox({ image, onClose }: LightboxProps) {
         <button
           onClick={onClose}
           className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-black/60 text-white backdrop-blur-sm hover:bg-black/80 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
-          aria-label="Tutup lightbox"
+          aria-label="Cerrar imagen"
         >
           <X className="h-4 w-4" />
         </button>
@@ -64,16 +64,16 @@ export function GallerySection() {
     <section
       id="gallery"
       className="py-24 section-padding overflow-hidden"
-      aria-label="Galeri foto"
+      aria-label="Galería de fotos"
     >
       <div className="mx-auto max-w-6xl">
         <Reveal direction="up">
           <div className="mb-14 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Pre-Wedding
+              Nuestros Recuerdos
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Galeri Foto
+              Galería de Fotos
             </h2>
             <div className="gold-divider w-24" aria-hidden />
           </div>

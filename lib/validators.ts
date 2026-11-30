@@ -9,20 +9,20 @@ import {
 export const rsvpSchema = z.object({
   name: z
     .string()
-    .min(2, "Nama minimal 2 karakter")
-    .max(MAX_NAME_LENGTH, `Nama maksimal ${MAX_NAME_LENGTH} karakter`)
-    .regex(/^[a-zA-Z\s\u00C0-\u024F\u1E00-\u1EFF'-]+$/, "Nama tidak valid"),
+    .min(2, "El nombre debe tener al menos 2 caracteres")
+    .max(MAX_NAME_LENGTH, `El nombre no puede exceder ${MAX_NAME_LENGTH} caracteres`)
+    .regex(/^[a-zA-Z\s\u00C0-\u024F\u1E00-\u1EFF'-]+$/, "Ingresa un nombre válido"),
   attendance: z.enum(["attending", "not_attending", "maybe"], {
-    errorMap: () => ({ message: "Pilih status kehadiran" }),
+    errorMap: () => ({ message: "Selecciona tu asistencia" }),
   }),
   guestCount: z
     .number()
     .int()
-    .min(MIN_GUEST_COUNT, `Minimal ${MIN_GUEST_COUNT} tamu`)
-    .max(MAX_GUEST_COUNT, `Maksimal ${MAX_GUEST_COUNT} tamu`),
+    .min(MIN_GUEST_COUNT, `Mínimo ${MIN_GUEST_COUNT} invitado`)
+    .max(MAX_GUEST_COUNT, `Máximo ${MAX_GUEST_COUNT} invitados`),
   message: z
     .string()
-    .max(MAX_MESSAGE_LENGTH, `Pesan maksimal ${MAX_MESSAGE_LENGTH} karakter`)
+    .max(MAX_MESSAGE_LENGTH, `El mensaje no puede exceder ${MAX_MESSAGE_LENGTH} caracteres`)
     .optional()
     .default(""),
 });
@@ -30,13 +30,13 @@ export const rsvpSchema = z.object({
 export const guestbookSchema = z.object({
   name: z
     .string()
-    .min(2, "Nama minimal 2 karakter")
-    .max(MAX_NAME_LENGTH, `Nama maksimal ${MAX_NAME_LENGTH} karakter`)
-    .regex(/^[a-zA-Z\s\u00C0-\u024F\u1E00-\u1EFF'-]+$/, "Nama tidak valid"),
+    .min(2, "El nombre debe tener al menos 2 caracteres")
+    .max(MAX_NAME_LENGTH, `El nombre no puede exceder ${MAX_NAME_LENGTH} caracteres`)
+    .regex(/^[a-zA-Z\s\u00C0-\u024F\u1E00-\u1EFF'-]+$/, "Ingresa un nombre válido"),
   message: z
     .string()
-    .min(5, "Pesan minimal 5 karakter")
-    .max(MAX_MESSAGE_LENGTH, `Pesan maksimal ${MAX_MESSAGE_LENGTH} karakter`),
+    .min(5, "El mensaje debe tener al menos 5 caracteres")
+    .max(MAX_MESSAGE_LENGTH, `El mensaje no puede exceder ${MAX_MESSAGE_LENGTH} caracteres`),
 });
 
 export type RsvpFormValues = z.infer<typeof rsvpSchema>;

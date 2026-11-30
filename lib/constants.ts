@@ -19,9 +19,9 @@ export const ACTIONS = {
 } as const;
 
 export const ATTENDANCE_OPTIONS = [
-  { value: "attending" as const, label: "Hadir" },
-  { value: "not_attending" as const, label: "Tidak Hadir" },
-  { value: "maybe" as const, label: "Mungkin Hadir" },
+  { value: "attending" as const, label: "Asistiré" },
+  { value: "not_attending" as const, label: "No asistiré" },
+  { value: "maybe" as const, label: "Tal vez" },
 ] as const;
 
 export const ANIMATION_DURATION = {

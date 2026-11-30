@@ -10,14 +10,14 @@ interface NavItem {
 }
 
 const navItems: NavItem[] = [
-  { id: "hero", label: "Beranda" },
-  { id: "countdown", label: "Hitung Mundur" },
-  { id: "event", label: "Acara" },
-  { id: "gallery", label: "Galeri" },
-  { id: "story", label: "Cerita" },
-  { id: "rsvp", label: "RSVP" },
-  { id: "guestbook", label: "Ucapan" },
-  { id: "gift", label: "Hadiah" },
+  { id: "hero", label: "Inicio" },
+  { id: "countdown", label: "Cuenta Regresiva" },
+  { id: "event", label: "Evento" },
+  { id: "gallery", label: "Galería" },
+  { id: "story", label: "Historia" },
+  { id: "rsvp", label: "Confirmar (RSVP)" },
+  { id: "guestbook", label: "Libro de Visitas" },
+  { id: "gift", label: "Regalos" },
 ];
 
 export function FloatingNavigation() {
@@ -64,7 +64,7 @@ export function FloatingNavigation() {
           exit={{ opacity: 0, x: 40 }}
           transition={{ duration: 0.4, ease: [0.19, 1, 0.22, 1] }}
           className="fixed right-4 top-1/2 z-40 -translate-y-1/2"
-          aria-label="Navigasi halaman"
+          aria-label="Navegación de la página"
         >
           <div className="flex flex-col items-end gap-1.5">
             <AnimatePresence>

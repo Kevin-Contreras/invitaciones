@@ -62,7 +62,7 @@ export function RsvpSection() {
     <section
       id="rsvp"
       className="relative py-24 section-padding overflow-hidden"
-      aria-label="Konfirmasi kehadiran"
+      aria-label="Confirmación de asistencia"
     >
       <AnimatedGradient className="z-0 opacity-50" />
 
@@ -70,15 +70,15 @@ export function RsvpSection() {
         <Reveal direction="up">
           <div className="mb-12 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Konfirmasi
+              Confirmación
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
               RSVP
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-sm text-balance">
-              Mohon konfirmasi kehadiran Anda paling lambat{" "}
-              <strong className="text-[#D4AF37]">10 Desember 2026</strong>.
+              Por favor confirma tu asistencia antes del{" "}
+              <strong className="text-[#D4AF37]">10 de Diciembre de 2026</strong>.
             </p>
           </div>
         </Reveal>
@@ -110,16 +110,37 @@ export function RsvpSection() {
                   </motion.div>
                   <div className="flex flex-col gap-1.5">
                     <h3 className="font-serif text-xl font-semibold text-[color:var(--text-primary)]">
-                      Terima Kasih!
+                      ¡Muchas Gracias!
                     </h3>
                     <p className="font-sans text-sm text-[color:var(--text-secondary)]">
-                      Konfirmasi kehadiran Anda telah kami terima. Kami sangat
-                      menantikan kehadiran Anda.
+                      Tu confirmación de asistencia ha sido registrada con éxito. ¡Nos dará mucho gusto compartir este momento contigo!
                     </p>
                   </div>
-                  <Button variant="outline" size="sm" onClick={handleReset}>
-                    Kirim Ulang
-                  </Button>
+                  <div className="flex flex-wrap items-center justify-center gap-3 mt-2">
+                    <a
+                      href={`https://api.whatsapp.com/send?text=${encodeURIComponent(
+                        `¡Hola! Confirmo mi asistencia a la boda de Arga & Nimas.\nNombre: ${name}\nAsistencia: ${
+                          attendance === "attending"
+                            ? "Sí asistiré"
+                            : attendance === "not_attending"
+                            ? "No podré asistir"
+                            : "Tal vez asista"
+                        }${
+                          attendance === "attending"
+                            ? `\nInvitados: ${guestCount}`
+                            : ""
+                        }${message ? `\nMensaje: ${message}` : ""}`
+                      )}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-xs font-semibold text-white shadow-md hover:bg-emerald-500 transition-all duration-200"
+                    >
+                      Enviar copia por WhatsApp
+                    </a>
+                    <Button variant="outline" size="sm" onClick={handleReset}>
+                      Enviar otra respuesta
+                    </Button>
+                  </div>
                 </motion.div>
               ) : (
                 <motion.form
@@ -132,9 +153,9 @@ export function RsvpSection() {
                   noValidate
                 >
                   <Input
-                    label="Nama Lengkap"
+                    label="Nombre Completo"
                     type="text"
-                    placeholder="Masukkan nama Anda"
+                    placeholder="Ingresa tu nombre y apellido"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     error={errors.name}
@@ -145,8 +166,8 @@ export function RsvpSection() {
 
                   <fieldset>
                     <legend className="mb-2 text-sm font-medium text-[color:var(--text-secondary)]">
-                      Konfirmasi Kehadiran{" "}
-                      <span className="text-[#D4AF37]" aria-label="wajib diisi">
+                      ¿Asistirás a nuestra boda?{" "}
+                      <span className="text-[#D4AF37]" aria-label="obligatorio">
                         *
                       </span>
                     </legend>
@@ -203,7 +224,7 @@ export function RsvpSection() {
                         className="text-sm font-medium text-[color:var(--text-secondary)]"
                       >
                         <Users className="inline h-3.5 w-3.5 mr-1 text-[#D4AF37]" aria-hidden />
-                        Jumlah Tamu
+                        Número de Invitados
                       </label>
                       <div className="flex items-center gap-3">
                         <button
@@ -212,7 +233,7 @@ export function RsvpSection() {
                             setGuestCount((v) => Math.max(1, v - 1))
                           }
                           className="flex h-10 w-10 items-center justify-center rounded-xl border border-[color:var(--border-color)] text-[color:var(--text-primary)] hover:border-[#D4AF37]/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
-                          aria-label="Kurangi jumlah tamu"
+                          aria-label="Disminuir número de invitados"
                         >
                           −
                         </button>
@@ -225,12 +246,12 @@ export function RsvpSection() {
                             setGuestCount((v) => Math.min(5, v + 1))
                           }
                           className="flex h-10 w-10 items-center justify-center rounded-xl border border-[color:var(--border-color)] text-[color:var(--text-primary)] hover:border-[#D4AF37]/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
-                          aria-label="Tambah jumlah tamu"
+                          aria-label="Aumentar número de invitados"
                         >
                           +
                         </button>
                         <span className="text-xs text-[color:var(--text-muted)]">
-                          (maks. 5 orang)
+                          (máx. 5 personas)
                         </span>
                       </div>
                       {errors.guestCount && (
@@ -242,8 +263,8 @@ export function RsvpSection() {
                   )}
 
                   <Textarea
-                    label="Pesan atau Doa (opsional)"
-                    placeholder="Tuliskan pesan atau doa Anda untuk kedua mempelai..."
+                    label="Mensaje o dedicatoria (opcional)"
+                    placeholder="Escribe un mensaje o felicitación para los novios..."
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     error={errors.message}
@@ -266,7 +287,7 @@ export function RsvpSection() {
                     loading={isLoading}
                     className="w-full mt-1"
                   >
-                    Kirim Konfirmasi
+                    Confirmar Asistencia
                   </Button>
                 </motion.form>
               )}

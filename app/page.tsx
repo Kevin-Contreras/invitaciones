@@ -20,7 +20,7 @@ const GallerySection = dynamic(
     import("@/components/sections/GallerySection").then(
       (m) => m.GallerySection
     ),
-  { loading: () => <LoadingState message="Memuat galeri..." className="py-24" /> }
+  { loading: () => <LoadingState message="Cargando galería..." className="py-24" /> }
 );
 
 const GuestbookSection = dynamic(
@@ -28,16 +28,16 @@ const GuestbookSection = dynamic(
     import("@/components/sections/GuestbookSection").then(
       (m) => m.GuestbookSection
     ),
-  { loading: () => <LoadingState message="Memuat buku tamu..." className="py-24" /> }
+  { loading: () => <LoadingState message="Cargando libro de visitas..." className="py-24" /> }
 );
 
 function useGuestNameFromUrl(): string {
-  if (typeof window === "undefined") return "Tamu Undangan";
+  if (typeof window === "undefined") return "Invitado Especial";
   const params = new URLSearchParams(window.location.search);
   const raw = params.get("to") ?? params.get("name") ?? "";
-  if (!raw) return "Tamu Undangan";
+  if (!raw) return "Invitado Especial";
   const decoded = decodeURIComponent(raw).trim().slice(0, 80);
-  return decoded || "Tamu Undangan";
+  return decoded || "Invitado Especial";
 }
 
 export default function WeddingPage() {

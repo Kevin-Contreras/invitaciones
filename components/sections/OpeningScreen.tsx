@@ -38,7 +38,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
           style={{ background: "var(--bg-primary)" }}
           role="dialog"
           aria-modal="true"
-          aria-label="Layar pembuka undangan pernikahan"
+          aria-label="Pantalla de apertura de la invitación"
         >
           <AnimatedGradient className="z-0" />
           <FloatingParticles count={20} className="z-0" />
@@ -51,7 +51,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
               className="flex flex-col items-center gap-1"
             >
               <span className="font-sans text-xs uppercase tracking-[0.3em] text-[color:var(--text-muted)]">
-                Undangan Pernikahan
+                Nuestra Boda
               </span>
               <div className="gold-divider my-3 w-24" aria-hidden />
             </motion.div>
@@ -69,7 +69,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
                 className="leading-tight"
               />
               <motion.span
-                initial={{ opacity: 0, scale: 0 }}
+                initial={{ opacity: 0, scale: 0.8 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ delay: 0.9, duration: 0.4 }}
                 className="font-serif text-2xl italic text-[#D4AF37]/70"
@@ -92,14 +92,14 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
               className="flex flex-col items-center gap-1"
             >
               <p className="font-sans text-sm text-[color:var(--text-muted)]">
-                Sabtu, 20 Desember 2026
+                Sábado, 20 de Diciembre de 2026
               </p>
               <p className="font-sans text-sm text-[color:var(--text-muted)]">
-                Grand Ballroom Nusantara, Yogyakarta
+                Grand Ballroom Nusantara, Ciudad de México
               </p>
             </motion.div>
 
-            {guestName && guestName !== "Tamu Undangan" && (
+            {guestName && guestName !== "Invitado Especial" && (
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -107,7 +107,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
                 className="rounded-2xl border border-[#D4AF37]/20 bg-[#D4AF37]/5 px-6 py-3"
               >
                 <p className="font-sans text-sm text-[color:var(--text-muted)]">
-                  Kepada Yth.
+                  Invitación especial para:
                 </p>
                 <p className="font-serif text-base font-semibold text-[#D4AF37]">
                   {guestName}
@@ -137,7 +137,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
                   transition={{ duration: 0.5 }}
                   aria-hidden
                 />
-                Buka Undangan
+                Abrir Invitación
               </motion.button>
             </motion.div>
           </div>

@@ -31,10 +31,10 @@ function AccountCard() {
           </div>
           <div>
             <p className="font-sans text-xs uppercase tracking-widest text-[color:var(--text-muted)]">
-              Transfer ke
+              Transferencia a
             </p>
             <p className="font-serif text-base font-semibold text-[color:var(--text-primary)]">
-              Bank {gift.bankName}
+              Banco {gift.bankName}
             </p>
           </div>
         </div>
@@ -43,7 +43,7 @@ function AccountCard() {
       <div className="p-6 flex flex-col gap-5">
         <div className="flex flex-col gap-1">
           <p className="font-sans text-xs text-[color:var(--text-muted)]">
-            Atas Nama
+            Titular
           </p>
           <p className="font-serif text-lg font-semibold text-[color:var(--text-primary)]">
             {gift.accountHolder}
@@ -52,7 +52,7 @@ function AccountCard() {
 
         <div className="flex flex-col gap-2">
           <p className="font-sans text-xs text-[color:var(--text-muted)]">
-            Nomor Rekening
+            Número de Cuenta / CLABE
           </p>
           <div className="flex items-center gap-3">
             <p className="font-mono text-xl font-bold tracking-widest text-[#D4AF37]">
@@ -70,8 +70,8 @@ function AccountCard() {
               whileTap={{ scale: 0.9 }}
               aria-label={
                 copied === "number"
-                  ? "Nomor rekening tersalin"
-                  : "Salin nomor rekening"
+                  ? "Número copiado"
+                  : "Copiar número de cuenta"
               }
             >
               <AnimatePresence mode="wait" initial={false}>
@@ -109,7 +109,7 @@ function AccountCard() {
                 role="status"
                 aria-live="polite"
               >
-                Nomor rekening tersalin ke clipboard
+                Número copiado al portapapeles
               </motion.p>
             )}
           </AnimatePresence>
@@ -124,22 +124,20 @@ export function GiftSection() {
     <section
       id="gift"
       className="py-24 section-padding overflow-hidden"
-      aria-label="Informasi hadiah dan rekening"
+      aria-label="Mesa de regalos y datos bancarios"
     >
       <div className="mx-auto max-w-md">
         <Reveal direction="up">
           <div className="mb-12 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Wedding Gift
+              Mesa de Regalos
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Hadiah
+              Detalles y Regalos
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-sm text-balance leading-relaxed">
-              Kehadiran dan doa Anda adalah hadiah terindah bagi kami. Namun
-              jika Anda ingin memberikan tanda kasih, kami menerima dengan penuh
-              rasa syukur.
+              Su presencia y cariño son nuestro mejor regalo. Si desean tener un detalle especial con nosotros para iniciar esta nueva etapa, ponemos a su disposición los siguientes datos:
             </p>
           </div>
         </Reveal>
@@ -150,8 +148,7 @@ export function GiftSection() {
 
         <Reveal delay={0.25} direction="up">
           <p className="mt-6 text-center font-sans text-xs text-[color:var(--text-muted)] leading-relaxed">
-            Konfirmasi transfer dapat dikirimkan melalui WhatsApp kepada
-            keluarga pengantin. Terima kasih atas kebaikan hati Anda.
+            ¡Muchas gracias por su inmenso amor y generosidad!
           </p>
         </Reveal>
       </div>

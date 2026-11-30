@@ -43,7 +43,7 @@ export function CountdownSection() {
     <section
       id="countdown"
       className="relative py-20 section-padding overflow-hidden"
-      aria-label="Hitung mundur hari pernikahan"
+      aria-label="Cuenta regresiva para la boda"
     >
       <div className="absolute inset-0 pointer-events-none" aria-hidden>
         <div className="h-px w-full bg-gradient-to-r from-transparent via-[#D4AF37]/20 to-transparent" />
@@ -54,14 +54,14 @@ export function CountdownSection() {
         <Reveal direction="up">
           <div className="mb-12 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Menuju Hari Bahagia
+              Rumbo a Nuestro Gran Día
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Hitung Mundur
+              Cuenta Regresiva
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)]">
-              Sabtu, 20 Desember 2026
+              Sábado, 20 de Diciembre de 2026
             </p>
           </div>
         </Reveal>
@@ -70,16 +70,16 @@ export function CountdownSection() {
           <Reveal direction="up">
             <div className="text-center py-12">
               <p className="font-serif text-2xl italic text-[#D4AF37]">
-                Alhamdulillah, hari bahagia telah tiba!
+                ¡El gran día ha llegado!
               </p>
               <p className="mt-2 font-sans text-sm text-[color:var(--text-muted)]">
-                Terima kasih atas doa dan kehadiran Anda.
+                Gracias por su cariño, bendiciones y compañía.
               </p>
             </div>
           </Reveal>
         ) : (
           <div className="flex items-center justify-center gap-3 sm:gap-5 flex-wrap">
-            <CountdownCard value={days} label="Hari" delay={0} />
+            <CountdownCard value={days} label="Días" delay={0} />
             <Reveal delay={0.15}>
               <span
                 className="font-serif text-2xl font-bold text-[#D4AF37]/50 pb-2 self-center"
@@ -88,7 +88,7 @@ export function CountdownSection() {
                 :
               </span>
             </Reveal>
-            <CountdownCard value={hours} label="Jam" delay={0.1} />
+            <CountdownCard value={hours} label="Horas" delay={0.1} />
             <Reveal delay={0.25}>
               <span
                 className="font-serif text-2xl font-bold text-[#D4AF37]/50 pb-2 self-center"
@@ -97,7 +97,7 @@ export function CountdownSection() {
                 :
               </span>
             </Reveal>
-            <CountdownCard value={minutes} label="Menit" delay={0.2} />
+            <CountdownCard value={minutes} label="Minutos" delay={0.2} />
             <Reveal delay={0.35}>
               <span
                 className="font-serif text-2xl font-bold text-[#D4AF37]/50 pb-2 self-center"
@@ -106,7 +106,7 @@ export function CountdownSection() {
                 :
               </span>
             </Reveal>
-            <CountdownCard value={seconds} label="Detik" delay={0.3} />
+            <CountdownCard value={seconds} label="Segundos" delay={0.3} />
           </div>
         )}
       </div>

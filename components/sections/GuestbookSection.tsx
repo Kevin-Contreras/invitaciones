@@ -26,7 +26,7 @@ interface EntryCardProps {
 }
 
 function EntryCard({ entry, index }: EntryCardProps) {
-  const formattedDate = new Date(entry.timestamp).toLocaleDateString("id-ID", {
+  const formattedDate = new Date(entry.timestamp).toLocaleDateString("es-ES", {
     day: "numeric",
     month: "short",
     year: "numeric",
@@ -58,7 +58,7 @@ function EntryCard({ entry, index }: EntryCardProps) {
               {entry.name}
             </span>
             <time
-              className="text-xs text-[color:var(--text-muted)] shrink-0"
+              className="text-xs text-[color:var(--text-muted)] shrink-0 capitalize"
               dateTime={entry.timestamp}
             >
               {formattedDate}
@@ -122,20 +122,20 @@ export function GuestbookSection() {
     <section
       id="guestbook"
       className="py-24 section-padding overflow-hidden"
-      aria-label="Buku tamu dan ucapan"
+      aria-label="Libro de visitas y felicitaciones"
     >
       <div className="mx-auto max-w-2xl">
         <Reveal direction="up">
           <div className="mb-12 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)]">
-              Doa &amp; Ucapan
+              Deseos y Felicitaciones
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
-              Buku Tamu
+              Libro de Visitas
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)]">
-              Tinggalkan ucapan dan doa untuk kedua mempelai.
+              Déjanos tus mejores deseos y bendiciones para nuestra nueva vida juntos.
             </p>
           </div>
         </Reveal>
@@ -166,10 +166,10 @@ export function GuestbookSection() {
                     <Heart className="h-6 w-6 text-[#D4AF37]" />
                   </motion.div>
                   <p className="font-serif text-lg font-semibold text-[color:var(--text-primary)]">
-                    Ucapan Terkirim!
+                    ¡Mensaje Publicado!
                   </p>
                   <p className="font-sans text-sm text-[color:var(--text-secondary)]">
-                    Terima kasih atas doa dan ucapan Anda yang indah.
+                    Muchas gracias por tus hermosas palabras y bendiciones.
                   </p>
                 </motion.div>
               ) : (
@@ -183,9 +183,9 @@ export function GuestbookSection() {
                   noValidate
                 >
                   <Input
-                    label="Nama"
+                    label="Tu Nombre"
                     type="text"
-                    placeholder="Nama Anda"
+                    placeholder="Ingresa tu nombre"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     error={errors.name}
@@ -195,8 +195,8 @@ export function GuestbookSection() {
                   />
 
                   <Textarea
-                    label="Pesan & Doa"
-                    placeholder="Tuliskan ucapan tulus Anda untuk Arga & Nimas..."
+                    label="Mensaje o Felicitación"
+                    placeholder="Escribe tus sinceros deseos para los novios..."
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     error={errors.message}
@@ -224,7 +224,7 @@ export function GuestbookSection() {
                     className="w-full gap-2"
                   >
                     <Send className="h-4 w-4" aria-hidden />
-                    Kirim Ucapan
+                    Enviar Felicitación
                   </Button>
                 </motion.form>
               )}
@@ -232,14 +232,14 @@ export function GuestbookSection() {
           </div>
         </Reveal>
 
-        <div aria-label="Daftar ucapan tamu" aria-live="polite">
+        <div aria-label="Lista de mensajes" aria-live="polite">
           {fetchState.status === "loading" && (
-            <LoadingState message="Memuat ucapan..." />
+            <LoadingState message="Cargando mensajes..." />
           )}
 
           {fetchState.status === "error" && (
             <ErrorState
-              message="Gagal memuat ucapan. Silakan refresh halaman."
+              message="No se pudieron cargar los mensajes. Por favor intenta de nuevo."
               onRetry={load}
             />
           )}
@@ -249,7 +249,7 @@ export function GuestbookSection() {
             <div className="flex flex-col gap-4">
               {entries.length === 0 && fetchState.status === "success" ? (
                 <p className="py-8 text-center font-sans text-sm text-[color:var(--text-muted)]">
-                  Belum ada ucapan. Jadilah yang pertama!
+                  Aún no hay mensajes. ¡Sé el primero en dejar tus buenos deseos!
                 </p>
               ) : (
                 entries.map((entry, i) => (
