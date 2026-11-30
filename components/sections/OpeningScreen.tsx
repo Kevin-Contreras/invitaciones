@@ -113,12 +113,6 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
                       <span>Misa: 12:00 PM • Recepción: 13:00 a 18:00 hrs</span>
                     </div>
                   </div>
-
-                  {guestName && (
-                    <p className="font-sans text-[10px] sm:text-[11px] text-[#335672]">
-                      Invitación para: <strong className="font-semibold text-[#0f2d48]">{guestName}</strong>
-                    </p>
-                  )}
                 </div>
 
                 {isOpen && (

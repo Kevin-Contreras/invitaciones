@@ -27,7 +27,8 @@ export function RsvpSection() {
       `Número de personas: ${guestCount}\n` +
       `¡Nos vemos para celebrar juntos este día tan especial! 🎉`;
 
-    const url = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
+    const phoneNumber = "50254132528";
+    const url = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(message)}`;
     window.open(url, "_blank");
   }
 
