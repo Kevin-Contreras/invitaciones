@@ -29,12 +29,12 @@ export function FloatingParticles({
     const generated = Array.from({ length: count }, (_, i) => ({
       id: i,
       x: Math.random() * 100,
-      size: Math.random() * 16 + 24, // Visibles y de buen tamaño (24px a 40px)
-      duration: Math.random() * 8 + 8, // Caída suave y tranquila
-      delay: Math.random() * 6,
-      opacity: Math.random() * 0.3 + 0.45, // Buen contraste visible sobre fondos celestes y blancos
+      size: Math.random() * 12 + 18, // Tamaño suave y elegante (18px a 30px)
+      duration: Math.random() * 8 + 10, // Caída muy suave, lenta y tranquila
+      delay: Math.random() * 7,
+      opacity: Math.random() * 0.2 + 0.25, // Opacidad tenue y delicada (0.25 a 0.45)
       symbol: SNOW_SYMBOLS[Math.floor(Math.random() * SNOW_SYMBOLS.length)],
-      drift: Math.random() * 50 - 25,
+      drift: Math.random() * 40 - 20,
     }));
     setSnowflakes(generated);
   }, [count]);
@@ -49,7 +49,7 @@ export function FloatingParticles({
       {snowflakes.map((s) => (
         <motion.div
           key={s.id}
-          className="absolute select-none font-serif text-[#3894d8] drop-shadow-[0_2px_8px_rgba(56,189,248,0.4)]"
+          className="absolute select-none font-serif text-[#8ec5ee] drop-shadow-[0_0_6px_rgba(186,230,253,0.3)]"
           style={{
             left: `${s.x}vw`,
             fontSize: `${s.size}px`,
