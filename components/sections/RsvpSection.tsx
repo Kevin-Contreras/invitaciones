@@ -57,7 +57,7 @@ export function RsvpSection() {
                 Confirmación por WhatsApp
               </h3>
               <p className="font-sans text-sm text-[color:var(--text-secondary)] leading-relaxed">
-                Haz clic en el botón de abajo para enviar un mensaje directo y confirmar que nos acompañarás a vivir esta noche mágica de Frozen.
+                Haz clic en el botón de abajo para enviar un mensaje directo y confirmar que nos acompañarás a celebrar este día tan especial.
               </p>
             </div>
 

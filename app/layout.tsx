@@ -22,16 +22,15 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Mis XV Años ❄ Perla María — 12 de Diciembre 2026",
   description:
-    "Te invito a celebrar mis XV años en una noche mágica con temática de Frozen este sábado 12 de diciembre de 2026.",
+    "Te invito a celebrar mis XV años este sábado 12 de diciembre de 2026.",
   keywords: [
     "XV años",
     "quinceañera",
     "mis quince",
     "Perla María",
     "invitacion digital",
-    "frozen",
     "2026",
-    "#PerlaMariaFrozenXV",
+    "#MisXVAñosPerlaMaria",
   ],
   authors: [{ name: "Perla María" }],
   creator: "Perla María",
@@ -55,7 +54,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: "Mis XV Años ❄ Perla María",
     description:
-      "Acompáñame a celebrar mis XV años en una noche mágica con temática Frozen. Sábado 12 de diciembre de 2026.",
+      "Acompáñame a celebrar mis XV años en una noche inolvidable. Sábado 12 de diciembre de 2026.",
     siteName: "Invitación XV Años Perla María",
     locale: "es_ES",
     images: [

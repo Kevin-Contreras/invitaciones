@@ -54,7 +54,7 @@ export function CountdownSection() {
         <Reveal direction="up">
           <div className="mb-12 flex flex-col items-center gap-3 text-center">
             <span className="font-sans text-xs uppercase tracking-[0.4em] text-[color:var(--text-muted)] flex items-center gap-1.5">
-              ❄ Rumbo a una Noche Mágica de Hielo ❄
+              ❄ Rumbo a Mis XV Años ❄
             </span>
             <h2 className="font-serif text-3xl font-bold gold-text sm:text-4xl">
               Cuenta Regresiva

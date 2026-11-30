@@ -98,7 +98,7 @@ export function EventDetailsSection() {
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-md text-balance">
-              Acompáñame a dar gracias a Dios en la ceremonia y posteriormente a celebrar en una noche mágica en nuestro reino de hielo.
+              Acompáñame a dar gracias a Dios en la ceremonia y posteriormente a celebrar en una recepción inolvidable.
             </p>
           </div>
         </Reveal>

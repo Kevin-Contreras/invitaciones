@@ -93,7 +93,7 @@ export function HeroSection() {
         <Reveal delay={1.1} direction="up">
           <div className="flex flex-col items-center gap-2 pt-2">
             <p className="font-serif text-base italic text-[color:var(--text-secondary)] max-w-md text-balance leading-relaxed">
-              &ldquo;Hay personas por las que vale la pena derretirse... Acompáñame a celebrar una noche mágica como de cuento de hadas.&rdquo;
+              &ldquo;Hay momentos en la vida que se guardan en el corazón para siempre... Acompáñame a celebrar mis quince años.&rdquo;
             </p>
             <p className="font-sans text-xs text-[#38BDF8]">
               ❄ {quinceanera.fullName} ❄
