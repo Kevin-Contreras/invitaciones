@@ -11,6 +11,7 @@ export function RsvpSection() {
   const [name, setName] = useState("");
   const [guestCount, setGuestCount] = useState("1");
   const [error, setError] = useState("");
+  const [lastSubmitTime, setLastSubmitTime] = useState(0);
 
   function handleSendWhatsApp(e: React.FormEvent) {
     e.preventDefault();
@@ -18,6 +19,14 @@ export function RsvpSection() {
       setError("Por favor ingresa tu nombre y apellido");
       return;
     }
+
+    // Rate Limiter del lado del cliente: 1 envío cada 10 segundos para evitar spam
+    const now = Date.now();
+    if (now - lastSubmitTime < 10000) {
+      setError("Por favor espera unos segundos antes de enviar otra confirmación");
+      return;
+    }
+    setLastSubmitTime(now);
     setError("");
 
     const message = 
