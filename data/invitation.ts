@@ -19,11 +19,11 @@ const misaEvent = {
   date: "2026-12-12",
   day: "Sábado",
   time: "12:00 hrs (12:00 pm)",
-  venue: "Catedral Metropolitana",
-  address: "Centro Histórico",
-  city: "Guatemala",
-  mapsUrl: "https://maps.google.com/?q=Catedral+Metropolitana",
-  mapsLabel: "Catedral Metropolitana",
+  venue: "Catedral Metropolitana de Santiago de Guatemala",
+  address: "Centro Histórico, 7a Avenida 6-73",
+  city: "Ciudad de Guatemala",
+  mapsUrl: "https://www.google.com/maps/place/Catedral+Metropolitana+de+Santiago+de+Guatemala/@14.6415606,-90.514677,17z/data=!3m1!4b1!4m6!3m5!1s0x8589a211453a1ea7:0xfbc8d420478501d7!8m2!3d14.6415554!4d-90.5121021!16s%2Fm%2F0bbts72?entry=ttu",
+  mapsLabel: "Catedral Metropolitana de Santiago de Guatemala",
 };
 
 const recepcionEvent = {
@@ -33,8 +33,8 @@ const recepcionEvent = {
   time: "13:00 a 18:00 hrs",
   venue: "Salón de Eventos Puertas Viejas",
   address: "Zona 2",
-  city: "Guatemala",
-  mapsUrl: "https://maps.google.com/?q=Salon+de+Eventos+Puertas+Viejas+Zona+2",
+  city: "Ciudad de Guatemala",
+  mapsUrl: "https://www.google.com/maps/place/Eventos+Puertas+Viejas/@14.6482529,-90.514273,17z/data=!4m10!1m2!2m1!1ssalon+de+eventos+puertas+viejas+!3m6!1s0x8589a36af34abe79:0xcdfdbb6cd9a061e!8m2!3d14.6482482!4d-90.5117173!15sCh9zYWxvbiBkZSBldmVudG9zIHB1ZXJ0YXMgdmllamFzWiEiH3NhbG9uIGRlIGV2ZW50b3MgcHVlcnRhcyB2aWVqYXOSAQ1wYXJ0eV9wbGFubmVymgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVU5hTjAxdFlqQkJSUkFC4AEA-gEECAAQHA!16s%2Fg%2F11q4gg3j73?entry=ttu",
   mapsLabel: "Salón de Eventos Puertas Viejas (Zona 2)",
 };
 
