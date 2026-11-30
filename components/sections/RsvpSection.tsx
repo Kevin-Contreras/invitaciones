@@ -69,7 +69,7 @@ export function RsvpSection() {
         <Reveal delay={0.1} direction="up">
           <form
             onSubmit={handleSendWhatsApp}
-            className="rounded-3xl bg-white p-7 sm:p-10 shadow-[0_15px_45px_rgba(164,198,226,0.35)] border border-[#a8cde8]/70 flex flex-col gap-6"
+            className="rounded-3xl bg-white p-6 sm:p-10 shadow-[0_15px_45px_rgba(164,198,226,0.35)] border border-[#a8cde8]/70 flex flex-col gap-5 sm:gap-6"
           >
             <div className="flex flex-col gap-2">
               <label htmlFor="guest-name" className="font-sans text-xs font-semibold text-[#0f2d48] uppercase tracking-wider flex items-center gap-1.5">
@@ -116,11 +116,11 @@ export function RsvpSection() {
               type="submit"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="mt-2 flex w-full items-center justify-center gap-2.5 rounded-2xl bg-[#0f2d48] hover:bg-[#1a4468] py-4 font-sans text-sm font-bold text-white shadow-[0_6px_20px_rgba(15,45,72,0.35)] transition-all cursor-pointer"
+              className="mt-2 flex w-full items-center justify-center gap-2 sm:gap-2.5 rounded-2xl bg-[#0f2d48] hover:bg-[#1a4468] px-4 py-3.5 sm:py-4 font-sans text-xs sm:text-sm font-bold text-white shadow-[0_6px_20px_rgba(15,45,72,0.3)] transition-all cursor-pointer text-center leading-snug"
             >
-              <MessageCircle className="h-5 w-5 fill-current text-sky-400" />
-              <span>Enviar Confirmación por WhatsApp</span>
-              <Send className="h-4 w-4" />
+              <MessageCircle className="h-4 w-4 sm:h-5 sm:w-5 shrink-0 fill-current text-sky-400" />
+              <span>Confirmar por WhatsApp</span>
+              <Send className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0 opacity-90" />
             </motion.button>
 
             <div className="flex items-center justify-center gap-1.5 pt-1 text-xs text-[#335672]/80 font-sans">
