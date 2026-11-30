@@ -1,112 +1,101 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { StaggerText } from "@/components/motion/StaggerText";
-import { FloatingParticles } from "@/components/motion/FloatingParticles";
-import { AnimatedGradient } from "@/components/motion/AnimatedGradient";
 import { Reveal } from "@/components/motion/Reveal";
 import { invitationData } from "@/data/invitation";
+import { Calendar, MapPin, Sparkles } from "lucide-react";
 
 export function HeroSection() {
-  const { quinceanera, event, hashtag } = invitationData;
+  const { quinceanera, event } = invitationData;
 
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden py-24 section-padding"
+      className="relative flex min-h-[92vh] flex-col items-center justify-center overflow-hidden py-20 px-4 text-center"
       aria-label="Mis XV Años - Información Principal"
     >
-      <AnimatedGradient className="z-0" />
-      <FloatingParticles count={22} className="z-0" />
-
-      <div className="absolute inset-0 z-0" aria-hidden>
-        <div className="absolute left-0 top-0 h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/30 to-transparent" />
-        <div className="absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/30 to-transparent" />
-      </div>
-
-      <div className="relative z-10 flex flex-col items-center gap-8 text-center max-w-4xl mx-auto">
+      <div className="relative z-10 mx-auto max-w-3xl flex flex-col items-center gap-7">
+        
+        {/* Badge Framer Luxury */}
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ opacity: 0, y: -15 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2, ease: [0.19, 1, 0.22, 1] }}
-          className="flex flex-col items-center gap-3"
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          className="inline-flex items-center gap-2 rounded-full border border-[#a8cde8]/70 bg-white/80 px-5 py-2 shadow-[0_4px_16px_rgba(164,198,226,0.3)] backdrop-blur-md"
         >
-          <span className="font-sans text-xs uppercase tracking-[0.4em] text-[#38BDF8] font-semibold">
-            Mis XV Años
+          <span className="text-xs text-sky-500">✦</span>
+          <span className="font-sans text-[11px] font-semibold uppercase tracking-[0.3em] text-[#0f2d48]">
+            Mis Quince Años
           </span>
-          <div className="gold-divider w-16" aria-hidden />
+          <span className="text-xs text-sky-500">✦</span>
         </motion.div>
 
+        {/* Nombre de la Quinceañera estilo Editorial */}
         <div className="flex flex-col items-center gap-2">
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-            className="font-serif text-2xl sm:text-3xl italic text-[color:var(--text-secondary)]"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.2, duration: 0.8 }}
+            className="font-serif italic text-lg sm:text-xl text-[#3884b8]"
           >
-            Celebramos los 15 de
+            Celebramos los 15 años de
           </motion.p>
           <motion.h1
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.1, delay: 0.5, ease: [0.19, 1, 0.22, 1] }}
-            className="gold-shimmer-text font-serif text-4xl font-bold leading-tight tracking-wide sm:text-6xl md:text-7xl lg:text-8xl px-2 break-words"
+            transition={{ delay: 0.35, duration: 1, ease: [0.16, 1, 0.3, 1] }}
+            className="font-serif text-5xl sm:text-7xl md:text-8xl font-bold tracking-tight text-[#0f2d48] drop-shadow-sm px-2"
           >
             {quinceanera.fullName}
           </motion.h1>
         </div>
 
-        <Reveal delay={0.7} direction="up">
-          <div className="max-w-md mx-auto my-2">
-            <div className="card-glass rounded-2xl p-5 border border-[#38BDF8]/20">
-              <span className="font-sans text-[11px] uppercase tracking-wider text-[#38BDF8] block mb-1 font-semibold">
-                Mis Queridos Padres
-              </span>
-              <p className="font-serif text-base font-semibold text-[color:var(--text-primary)]">
-                {quinceanera.parents}
-              </p>
-            </div>
+        {/* Fecha y Lugar destacado */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.5, duration: 0.8 }}
+          className="flex flex-col items-center gap-3"
+        >
+          <div className="h-0.5 w-20 bg-gradient-to-r from-transparent via-sky-300 to-transparent my-1" />
+          <div className="rounded-2xl bg-white/90 px-6 py-3.5 shadow-[0_8px_25px_rgba(164,198,226,0.25)] border border-[#cfe3f5] flex flex-col gap-1 text-center">
+            <p className="font-sans text-sm sm:text-base font-semibold text-[#0f2d48] tracking-wide uppercase">
+              Sábado, 12 de Diciembre 2026
+            </p>
+            <p className="font-sans text-xs text-[#1d4e77]">
+              {event.recepcion.venue} • {event.recepcion.city}
+            </p>
+          </div>
+        </motion.div>
+
+        {/* Padres */}
+        <Reveal delay={0.65} direction="up">
+          <div className="rounded-2xl bg-white/70 p-4 border border-[#e1eef9] shadow-sm max-w-md mx-auto">
+            <span className="font-sans text-[10px] uppercase tracking-[0.25em] text-[#3884b8] font-semibold block mb-1">
+              Mis Padres
+            </span>
+            <p className="font-serif text-sm font-semibold text-[#0f2d48]">
+              {quinceanera.parents}
+            </p>
           </div>
         </Reveal>
 
-        <Reveal delay={0.9} direction="up">
-          <div className="flex flex-col items-center gap-4">
-            <div className="gold-divider w-32" aria-hidden />
-            <div className="flex flex-col items-center gap-1.5">
-              <p className="font-sans text-sm font-medium uppercase tracking-[0.25em] text-[#38BDF8]">
-                {event.recepcion.day}, {new Date(event.recepcion.date).toLocaleDateString("es-ES", {
-                  day: "numeric",
-                  month: "long",
-                  year: "numeric",
-                })}
-              </p>
-              <p className="font-sans text-sm text-[color:var(--text-muted)]">
-                {event.recepcion.venue} — {event.recepcion.city}
-              </p>
-            </div>
-          </div>
-        </Reveal>
-
-        <Reveal delay={1.1} direction="up">
-          <div className="flex flex-col items-center gap-2 pt-2">
-            <p className="font-serif text-base italic text-[color:var(--text-secondary)] max-w-md text-balance leading-relaxed">
-              &ldquo;Hay momentos en la vida que se guardan en el corazón para siempre... Acompáñame a celebrar mis quince años.&rdquo;
-            </p>
-            <p className="font-sans text-xs text-[#38BDF8]">
-              ❄ {quinceanera.fullName} ❄
-            </p>
-          </div>
+        {/* Cita */}
+        <Reveal delay={0.8} direction="up">
+          <p className="font-serif italic text-sm sm:text-base text-[#1d4e77] max-w-lg leading-relaxed text-balance">
+            &ldquo;Hay momentos en la vida que se guardan en el corazón para siempre... Acompáñame a celebrar mis quince años.&rdquo;
+          </p>
         </Reveal>
       </div>
 
       <motion.div
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
-        animate={{ y: [0, 8, 0] }}
+        className="absolute bottom-6 left-1/2 -translate-x-1/2"
+        animate={{ y: [0, 6, 0] }}
         transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
         aria-hidden
       >
-        <div className="h-10 w-5 rounded-full border border-[#38BDF8]/30 flex items-start justify-center pt-1.5">
-          <div className="h-2.5 w-0.5 rounded-full bg-[#38BDF8]/60" />
+        <div className="h-9 w-5 rounded-full border border-sky-300 flex items-start justify-center pt-1.5 bg-white/50">
+          <div className="h-2 w-0.5 rounded-full bg-sky-500" />
         </div>
       </motion.div>
     </section>
