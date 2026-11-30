@@ -7,11 +7,13 @@ import { cn } from "@/lib/utils";
 
 interface MusicPlayerProps {
   src?: string;
+  autoPlay?: boolean;
   className?: string;
 }
 
 export function MusicPlayer({
-  src = "/audio/wedding-music.mp3",
+  src = "/audio/frozen-let-it-go.mp3",
+  autoPlay = false,
   className,
 }: MusicPlayerProps) {
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -22,11 +24,24 @@ export function MusicPlayer({
     const audio = audioRef.current;
     if (!audio) return;
 
-    const onCanPlay = () => setReady(true);
+    const onCanPlay = () => {
+      setReady(true);
+      if (autoPlay && !playing) {
+        audio.volume = 0.5;
+        audio.loop = true;
+        audio.play().then(() => setPlaying(true)).catch(() => {});
+      }
+    };
     const onEnded = () => setPlaying(false);
 
     audio.addEventListener("canplaythrough", onCanPlay);
     audio.addEventListener("ended", onEnded);
+
+    if (autoPlay) {
+      audio.volume = 0.5;
+      audio.loop = true;
+      audio.play().then(() => setPlaying(true)).catch(() => {});
+    }
     return () => {
       audio.removeEventListener("canplaythrough", onCanPlay);
       audio.removeEventListener("ended", onEnded);

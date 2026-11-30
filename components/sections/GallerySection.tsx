@@ -45,9 +45,6 @@ export function GallerySection() {
               Galería de Fotos
             </h2>
             <div className="gold-divider w-24" aria-hidden />
-            <p className="font-sans text-sm text-[#1d4e77]">
-              Desliza para ver las fotos de la sesión de quince años de Perla María.
-            </p>
           </div>
         </Reveal>
 
