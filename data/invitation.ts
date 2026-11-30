@@ -81,7 +81,7 @@ export const invitationData: InvitationData = {
       year: "2026",
       title: "¡Mis XV Años!",
       description:
-        "Sábado, 20 de Diciembre de 2026. El momento tan esperado ha llegado: dar gracias por mis 15 años de vida y celebrar este sueño junto a ti.",
+        "Sábado, 12 de Diciembre de 2026. El momento tan esperado ha llegado: dar gracias por mis 15 años de vida y celebrar este sueño junto a ti.",
     },
   ],
   gallery: [

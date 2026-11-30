@@ -9,7 +9,8 @@ interface EventCardProps {
 }
 
 function EventCard({ detail, delay = 0 }: EventCardProps) {
-  const displayDate = new Date(detail.date).toLocaleDateString("es-ES", {
+  const [year, month, day] = detail.date.split("-").map(Number);
+  const displayDate = new Date(year, month - 1, day).toLocaleDateString("es-ES", {
     weekday: "long",
     day: "numeric",
     month: "long",
