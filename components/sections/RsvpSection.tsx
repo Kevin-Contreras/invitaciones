@@ -45,7 +45,7 @@ export function RsvpSection() {
               Confirmar Asistencia
             </span>
             <h2 className="font-serif text-3xl font-bold text-[#0f2d48] sm:text-4xl">
-              RSVP
+              ¿Nos acompañas?
             </h2>
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[#1d4e77] max-w-sm text-balance">

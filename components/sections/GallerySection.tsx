@@ -42,9 +42,12 @@ export function GallerySection() {
               Recuerdos Especiales
             </span>
             <h2 className="font-serif text-3xl font-bold text-[#0f2d48] sm:text-4xl">
-              Galería de Fotos
+              Quince años de recuerdos
             </h2>
             <div className="gold-divider w-24" aria-hidden />
+            <p className="font-serif italic text-sm text-[#1d4e77]">
+              De mis primeros pasos a este nuevo sueño
+            </p>
           </div>
         </Reveal>
 
