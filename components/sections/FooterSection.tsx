@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Share2, Check, Heart } from "lucide-react";
+import { Share2, Check } from "lucide-react";
 import { GoldShimmerText } from "@/components/motion/GoldShimmerText";
 import { FloatingParticles } from "@/components/motion/FloatingParticles";
 import { Button } from "@/components/ui/Button";
@@ -113,10 +113,6 @@ export function FooterSection() {
           <p className="font-sans text-xs font-medium text-[#0f2d48]/90 leading-relaxed max-w-sm">
             Agradezco a Dios por mis 15 años de vida y a ti por formar parte de mi camino. ¡Será un honor festejarlo juntos!
           </p>
-          <div className="flex items-center gap-2 text-xs font-semibold text-[#0f2d48]">
-            <Heart className="h-3.5 w-3.5 text-rose-500 fill-rose-500" aria-hidden />
-            <span>Esperamos contar con tu valiosa presencia</span>
-          </div>
           <p className="font-sans text-[11px] font-medium text-[#0f2d48]/70">
             © 2026 {quinceanera.fullName}
           </p>
