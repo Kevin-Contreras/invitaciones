@@ -110,6 +110,6 @@ export const invitationData: InvitationData = {
       height: 1364,
     },
   ],
-  hashtag: "#MisXVAñosPerlaMaria",
+  hashtag: "",
   themeColor: "#38BDF8",
 };

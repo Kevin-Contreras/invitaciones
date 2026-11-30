@@ -84,9 +84,6 @@ export function HeroSection() {
                 {event.recepcion.venue} — {event.recepcion.city}
               </p>
             </div>
-            <p className="font-sans text-xs text-[color:var(--text-muted)] tracking-wider">
-              {hashtag}
-            </p>
           </div>
         </Reveal>
 

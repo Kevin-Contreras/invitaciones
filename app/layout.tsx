@@ -30,7 +30,6 @@ export const metadata: Metadata = {
     "Perla María",
     "invitacion digital",
     "2026",
-    "#MisXVAñosPerlaMaria",
   ],
   authors: [{ name: "Perla María" }],
   creator: "Perla María",
