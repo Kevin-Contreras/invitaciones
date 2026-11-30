@@ -187,20 +187,16 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
                 className="absolute inset-0 bg-gradient-to-b from-[#f2f8fd] via-[#dcedfa] to-[#c7e0f4] rounded-t-2xl shadow-md border-t border-white cursor-pointer"
                 onClick={handleOpen}
               >
-                {/* SELLO DE LACRE REALISTA ESTÁTICO */}
+                {/* LETRAS 'XV' LIMPIAS SIN CÍRCULO */}
                 {!isOpen && (
                   <div
                     className="absolute top-[40%] left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center cursor-pointer pointer-events-auto"
                   >
-                    <div className="relative h-12 w-12 sm:h-14 sm:w-14 rounded-full bg-gradient-to-br from-[#7dd3fc] via-[#38bdf8] to-[#0284c7] p-1 shadow-[0_6px_18px_rgba(2,132,199,0.4)] flex items-center justify-center border-2 border-white/70">
-                      <div className="h-full w-full rounded-full bg-gradient-to-br from-[#0284c7] to-[#0369a1] flex items-center justify-center shadow-inner border border-sky-300">
-                        <div className="flex flex-col items-center justify-center text-white font-serif">
-                          <span className="text-[9px] sm:text-[10px] leading-none text-sky-200">👑</span>
-                          <span className="text-base sm:text-lg font-bold leading-none tracking-tight drop-shadow-md mt-0.5">
-                            XV
-                          </span>
-                        </div>
-                      </div>
+                    <div className="flex flex-col items-center justify-center text-[#0f2d48] font-serif select-none drop-shadow-[0_2px_4px_rgba(56,189,248,0.3)]">
+                      <span className="text-xs sm:text-sm leading-none mb-0.5">👑</span>
+                      <span className="text-xl sm:text-2xl font-bold leading-none tracking-wider text-[#0f2d48]">
+                        XV
+                      </span>
                     </div>
                   </div>
                 )}
