@@ -82,6 +82,9 @@ export function EventDetailsSection() {
     <section
       id="event"
       className="relative py-24 section-padding overflow-hidden"
+      style={{
+        background: "linear-gradient(180deg, #d2e7f8 0%, #c4def4 50%, #b6d5f0 100%)",
+      }}
       aria-label="Detalles de los eventos de XV años"
     >
       <div className="relative z-10 mx-auto max-w-5xl">

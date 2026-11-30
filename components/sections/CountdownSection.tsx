@@ -42,12 +42,15 @@ export function CountdownSection() {
   return (
     <section
       id="countdown"
-      className="relative py-20 section-padding overflow-hidden"
+      className="relative py-24 section-padding overflow-hidden"
+      style={{
+        background: "linear-gradient(180deg, #f0f7fd 0%, #e1eef9 50%, #d2e7f8 100%)",
+      }}
       aria-label="Cuenta regresiva para mis XV años"
     >
       <div className="absolute inset-0 pointer-events-none" aria-hidden>
-        <div className="h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/20 to-transparent" />
-        <div className="absolute bottom-0 h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/20 to-transparent" />
+        <div className="h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/30 to-transparent" />
+        <div className="absolute bottom-0 h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/30 to-transparent" />
       </div>
 
       <div className="mx-auto max-w-4xl">

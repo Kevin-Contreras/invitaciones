@@ -33,6 +33,9 @@ export function GallerySection() {
     <section
       id="gallery"
       className="py-24 section-padding overflow-hidden"
+      style={{
+        background: "linear-gradient(180deg, #b6d5f0 0%, #cce2f4 50%, #e2effa 100%)",
+      }}
       aria-label="Galería de fotos de Perla María"
     >
       <div className="mx-auto max-w-4xl">

@@ -42,6 +42,9 @@ export function FooterSection() {
     <footer
       id="footer"
       className="relative overflow-hidden pt-24 pb-12 section-padding"
+      style={{
+        background: "linear-gradient(180deg, #b8d8f2 0%, #a2cbf0 100%)",
+      }}
       aria-label="Pie de página"
     >
       <FloatingParticles count={14} className="z-0" />

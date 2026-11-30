@@ -36,6 +36,9 @@ export function RsvpSection() {
     <section
       id="rsvp"
       className="relative py-24 section-padding overflow-hidden"
+      style={{
+        background: "linear-gradient(180deg, #e2effa 0%, #cee4f6 50%, #b8d8f2 100%)",
+      }}
       aria-label="Confirmación de asistencia por WhatsApp"
     >
       <div className="relative z-10 mx-auto max-w-xl">
