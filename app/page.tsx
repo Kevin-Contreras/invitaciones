@@ -44,7 +44,7 @@ export default function WeddingPage() {
 
           <FloatingNavigation />
 
-          <main id="main-content" tabIndex={-1}>
+          <main id="main-content" tabIndex={-1} className="relative z-10">
             <HeroSection />
             <CountdownSection />
             <EventDetailsSection />
