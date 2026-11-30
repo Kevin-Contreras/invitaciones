@@ -63,7 +63,7 @@ export function CountdownSection() {
               Cuenta Regresiva
             </h2>
             <div className="gold-divider w-24" aria-hidden />
-            <p className="font-sans text-sm text-[color:var(--text-secondary)]">
+            <p className="font-sans text-lg sm:text-2xl font-bold text-[#0f2d48] tracking-wide mt-2">
               Sábado, 12 de Diciembre de 2026
             </p>
           </div>

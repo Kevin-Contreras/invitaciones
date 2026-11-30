@@ -48,13 +48,28 @@ export function HeroSection() {
           >
             {quinceanera.fullName}
           </motion.h1>
+
+          {/* Bendición de los padres directamente abajo del nombre (sin caja) */}
+          <motion.div
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.5, duration: 0.8 }}
+            className="flex flex-col items-center gap-1 mt-3"
+          >
+            <p className="font-serif italic text-sm sm:text-base text-[#3884b8]">
+              Con el amor y la bendición de mis padres
+            </p>
+            <p className="font-serif text-base sm:text-lg font-semibold text-[#0f2d48]">
+              Patricia Bernardo y Pedro Antonio Rodríguez
+            </p>
+          </motion.div>
         </div>
 
         {/* Fecha y Lugar destacado */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.5, duration: 0.8 }}
+          transition={{ delay: 0.6, duration: 0.8 }}
           className="flex flex-col items-center gap-3"
         >
           <div className="h-0.5 w-20 bg-gradient-to-r from-transparent via-sky-300 to-transparent my-1" />
@@ -68,20 +83,8 @@ export function HeroSection() {
           </div>
         </motion.div>
 
-        {/* Padres */}
-        <Reveal delay={0.65} direction="up">
-          <div className="rounded-2xl bg-white/70 p-4 border border-[#e1eef9] shadow-sm max-w-md mx-auto">
-            <span className="font-sans text-[10px] uppercase tracking-[0.25em] text-[#3884b8] font-semibold block mb-1">
-              Mis Padres
-            </span>
-            <p className="font-serif text-sm font-semibold text-[#0f2d48]">
-              {quinceanera.parents}
-            </p>
-          </div>
-        </Reveal>
-
         {/* Cita */}
-        <Reveal delay={0.8} direction="up">
+        <Reveal delay={0.75} direction="up">
           <p className="font-serif italic text-sm sm:text-base text-[#1d4e77] max-w-lg leading-relaxed text-balance">
             &ldquo;Hay momentos en la vida que se guardan en el corazón para siempre... Acompáñame a celebrar mis quince años.&rdquo;
           </p>

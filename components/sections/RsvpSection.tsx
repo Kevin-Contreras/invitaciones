@@ -116,9 +116,9 @@ export function RsvpSection() {
               type="submit"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="mt-2 flex w-full items-center justify-center gap-2.5 rounded-2xl bg-[#25D366] py-4 font-sans text-sm font-bold text-white shadow-[0_6px_20px_rgba(37,211,102,0.35)] transition-all hover:bg-[#20ba59] cursor-pointer"
+              className="mt-2 flex w-full items-center justify-center gap-2.5 rounded-2xl bg-[#0f2d48] hover:bg-[#1a4468] py-4 font-sans text-sm font-bold text-white shadow-[0_6px_20px_rgba(15,45,72,0.35)] transition-all cursor-pointer"
             >
-              <MessageCircle className="h-5 w-5 fill-current" />
+              <MessageCircle className="h-5 w-5 fill-current text-sky-400" />
               <span>Enviar Confirmación por WhatsApp</span>
               <Send className="h-4 w-4" />
             </motion.button>
