@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#183f66" />
+      <stop offset="60%" stop-color="#0f2d48" />
+      <stop offset="100%" stop-color="#071726" />
+    </radialGradient>
+
+    <!-- Tiara & Accent Gradient -->
+    <linearGradient id="tiaraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="35%" stop-color="#38bdf8" />
+      <stop offset="70%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#7dd3fc" />
+    </linearGradient>
+
+    <!-- Text Gradient -->
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#f0f9ff" />
+      <stop offset="100%" stop-color="#bae6fd" />
+    </linearGradient>
+
+    <!-- Soft Drop Shadow -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#020d18" flood-opacity="0.6" />
+    </filter>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Squircle Base -->
+  <rect x="20" y="20" width="472" height="472" rx="115" ry="115" fill="url(#bgGrad)" stroke="#38bdf8" stroke-width="8" stroke-opacity="0.8" />
+  <!-- Inner delicate border -->
+  <rect x="36" y="36" width="440" height="440" rx="100" ry="100" fill="none" stroke="#bae6fd" stroke-width="2" stroke-opacity="0.35" />
+
+  <!-- Side Sparkles -->
+  <!-- Top Left Sparkle -->
+  <path d="M 120 160 Q 120 180 100 180 Q 120 180 120 200 Q 120 180 140 180 Q 120 180 120 160 Z" fill="#7dd3fc" opacity="0.8" />
+  <circle cx="120" cy="180" r="3" fill="#ffffff" />
+
+  <!-- Top Right Sparkle -->
+  <path d="M 392 160 Q 392 180 372 180 Q 392 180 392 200 Q 392 180 412 180 Q 392 180 392 160 Z" fill="#7dd3fc" opacity="0.8" />
+  <circle cx="392" cy="180" r="3" fill="#ffffff" />
+
+  <!-- Tiara / Corona Group -->
+  <g filter="url(#shadow)">
+    <!-- Base curved headband -->
+    <path d="M 145 228 Q 256 242 367 228 C 362 238 350 246 256 246 C 162 246 150 238 145 228 Z" fill="#bae6fd" />
+
+    <!-- Tiara Body with elegant filigree peaks -->
+    <path d="
+      M 152 227
+      Q 160 190 168 178
+      Q 185 208 202 215
+      Q 214 165 224 150
+      Q 240 195 256 198
+      Q 256 130 256 118
+      Q 256 130 256 198
+      Q 272 195 288 150
+      Q 298 165 310 215
+      Q 327 208 344 178
+      Q 352 190 360 227
+      Q 256 238 152 227 Z
+    " fill="url(#tiaraGrad)" stroke="#e0f2fe" stroke-width="3" />
+
+    <!-- Jewels / Pearls atop each peak -->
+    <!-- Center Jewel (Diamond Star) -->
+    <circle cx="256" cy="115" r="14" fill="#ffffff" stroke="#38bdf8" stroke-width="3" />
+    <path d="M 256 95 Q 256 115 236 115 Q 256 115 256 135 Q 256 115 276 115 Q 256 115 256 95 Z" fill="#ffffff" />
+
+    <!-- Mid Inner Peaks -->
+    <circle cx="224" cy="148" r="9" fill="#ffffff" stroke="#38bdf8" stroke-width="2.5" />
+    <circle cx="288" cy="148" r="9" fill="#ffffff" stroke="#38bdf8" stroke-width="2.5" />
+
+    <!-- Mid Outer Peaks -->
+    <circle cx="168" cy="176" r="7.5" fill="#ffffff" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="344" cy="176" r="7.5" fill="#ffffff" stroke="#38bdf8" stroke-width="2" />
+
+    <!-- Small pearls on headband -->
+    <circle cx="200" cy="235" r="3.5" fill="#ffffff" />
+    <circle cx="228" cy="237" r="3.5" fill="#ffffff" />
+    <circle cx="256" cy="238" r="4.5" fill="#ffffff" />
+    <circle cx="284" cy="237" r="3.5" fill="#ffffff" />
+    <circle cx="312" cy="235" r="3.5" fill="#ffffff" />
+  </g>
+
+  <!-- 'XV' Monogram -->
+  <g filter="url(#shadow)">
+    <text
+      x="256"
+      y="415"
+      text-anchor="middle"
+      font-family="'Playfair Display', 'Times New Roman', 'Georgia', serif"
+      font-size="185"
+      font-weight="bold"
+      letter-spacing="4"
+      fill="url(#textGrad)"
+      stroke="#0f2d48"
+      stroke-width="3"
+    >XV</text>
+  </g>
+
+  <!-- Delicate Subtitle Accent -->
+  <text
+    x="256"
+    y="452"
+    text-anchor="middle"
+    font-family="'Inter', -apple-system, sans-serif"
+    font-size="22"
+    font-weight="600"
+    letter-spacing="9"
+    fill="#7dd3fc"
+    opacity="0.95"
+  >PERLA MARÍA</text>
+</svg>
