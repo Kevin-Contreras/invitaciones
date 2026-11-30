@@ -123,5 +123,5 @@ export const invitationData: InvitationData = {
     },
   ],
   hashtag: "#MisXVAñosValeria",
-  themeColor: "#D4AF37",
+  themeColor: "#38BDF8",
 };

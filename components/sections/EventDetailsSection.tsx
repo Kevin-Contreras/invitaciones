@@ -19,9 +19,9 @@ function EventCard({ detail, delay = 0 }: EventCardProps) {
 
   return (
     <Reveal delay={delay} direction="up">
-      <article className="card-glass rounded-3xl p-8 flex flex-col gap-6 border border-[#D4AF37]/15 shadow-[0_4px_24px_rgba(212,175,55,0.08)]">
+      <article className="card-glass rounded-3xl p-8 flex flex-col gap-6 border border-[#38BDF8]/20 shadow-[0_4px_24px_rgba(56,189,248,0.1)]">
         <div className="flex flex-col gap-2">
-          <span className="font-sans text-xs uppercase tracking-[0.3em] text-[#D4AF37]">
+          <span className="font-sans text-xs uppercase tracking-[0.3em] text-[#38BDF8] font-semibold">
             {detail.name}
           </span>
           <h3 className="font-serif text-2xl font-bold text-[color:var(--text-primary)]">
@@ -32,7 +32,7 @@ function EventCard({ detail, delay = 0 }: EventCardProps) {
 
         <div className="flex flex-col gap-4">
           <div className="flex items-start gap-3">
-            <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#D4AF37]" aria-hidden />
+            <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#38BDF8]" aria-hidden />
             <div>
               <p className="font-sans text-sm text-[color:var(--text-primary)] capitalize">
                 {displayDate}
@@ -41,14 +41,14 @@ function EventCard({ detail, delay = 0 }: EventCardProps) {
           </div>
 
           <div className="flex items-start gap-3">
-            <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#D4AF37]" aria-hidden />
+            <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#38BDF8]" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-primary)]">
               {detail.time}
             </p>
           </div>
 
           <div className="flex items-start gap-3">
-            <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D4AF37]" aria-hidden />
+            <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#38BDF8]" aria-hidden />
             <div className="flex flex-col gap-0.5">
               <p className="font-sans text-sm text-[color:var(--text-primary)]">
                 {detail.venue}
@@ -64,7 +64,7 @@ function EventCard({ detail, delay = 0 }: EventCardProps) {
           href={detail.mapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 rounded-xl border border-[#D4AF37]/40 px-5 py-3 text-sm font-medium text-[#D4AF37] transition-all duration-300 hover:bg-[#D4AF37]/10 hover:border-[#D4AF37]/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] w-fit"
+          className="inline-flex items-center gap-2 rounded-xl border border-[#38BDF8]/40 px-5 py-3 text-sm font-medium text-[#38BDF8] transition-all duration-300 hover:bg-[#38BDF8]/10 hover:border-[#38BDF8]/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] w-fit"
           aria-label={`Ver ${detail.mapsLabel} en Google Maps`}
         >
           <MapPin className="h-3.5 w-3.5" aria-hidden />

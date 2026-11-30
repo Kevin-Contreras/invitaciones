@@ -83,7 +83,7 @@ export function GallerySection() {
           {gallery.map((image, i) => (
             <Reveal key={i} delay={i * 0.08} direction="up">
               <motion.button
-                className="group relative w-full overflow-hidden rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] focus-visible:ring-offset-2"
+                className="group relative w-full overflow-hidden rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] focus-visible:ring-offset-2"
                 onClick={() => setSelected(image)}
                 whileHover={{ scale: 1.02 }}
                 transition={{ duration: 0.3, ease: [0.19, 1, 0.22, 1] }}
@@ -102,13 +102,13 @@ export function GallerySection() {
                     <motion.div
                       initial={{ opacity: 0, scale: 0.5 }}
                       whileHover={{ opacity: 1, scale: 1 }}
-                      className="flex h-10 w-10 items-center justify-center rounded-full bg-[#D4AF37]/90 text-[#2A1E12]"
+                      className="flex h-10 w-10 items-center justify-center rounded-full bg-[#38BDF8]/90 text-[#082F49]"
                       aria-hidden
                     >
                       <ZoomIn className="h-4 w-4" />
                     </motion.div>
                   </div>
-                  <div className="absolute inset-0 rounded-2xl border border-[#D4AF37]/0 transition-all duration-300 group-hover:border-[#D4AF37]/30" aria-hidden />
+                  <div className="absolute inset-0 rounded-2xl border border-[#38BDF8]/0 transition-all duration-300 group-hover:border-[#38BDF8]/30" aria-hidden />
                 </div>
               </motion.button>
             </Reveal>

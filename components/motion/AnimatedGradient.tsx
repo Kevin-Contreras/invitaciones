@@ -16,15 +16,15 @@ export function AnimatedGradient({
   const prefersReduced = useReducedMotionSafe();
 
   const lightGradients = [
-    "radial-gradient(ellipse at 20% 50%, rgba(212,175,55,0.12) 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(245,215,110,0.08) 0%, transparent 60%)",
-    "radial-gradient(ellipse at 60% 80%, rgba(212,175,55,0.1) 0%, transparent 60%), radial-gradient(ellipse at 30% 10%, rgba(184,134,11,0.08) 0%, transparent 60%)",
-    "radial-gradient(ellipse at 50% 30%, rgba(245,215,110,0.1) 0%, transparent 60%), radial-gradient(ellipse at 90% 70%, rgba(212,175,55,0.08) 0%, transparent 60%)",
+    "radial-gradient(ellipse at 20% 50%, rgba(56,189,248,0.18) 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(125,211,252,0.15) 0%, transparent 60%)",
+    "radial-gradient(ellipse at 60% 80%, rgba(56,189,248,0.16) 0%, transparent 60%), radial-gradient(ellipse at 30% 10%, rgba(2,132,199,0.12) 0%, transparent 60%)",
+    "radial-gradient(ellipse at 50% 30%, rgba(125,211,252,0.18) 0%, transparent 60%), radial-gradient(ellipse at 90% 70%, rgba(56,189,248,0.14) 0%, transparent 60%)",
   ];
 
   const darkGradients = [
-    "radial-gradient(ellipse at 20% 50%, rgba(212,175,55,0.08) 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(184,134,11,0.05) 0%, transparent 60%)",
-    "radial-gradient(ellipse at 60% 80%, rgba(212,175,55,0.06) 0%, transparent 60%), radial-gradient(ellipse at 30% 10%, rgba(245,215,110,0.05) 0%, transparent 60%)",
-    "radial-gradient(ellipse at 50% 30%, rgba(184,134,11,0.07) 0%, transparent 60%), radial-gradient(ellipse at 90% 70%, rgba(212,175,55,0.05) 0%, transparent 60%)",
+    "radial-gradient(ellipse at 20% 50%, rgba(56,189,248,0.14) 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(2,132,199,0.1) 0%, transparent 60%)",
+    "radial-gradient(ellipse at 60% 80%, rgba(56,189,248,0.12) 0%, transparent 60%), radial-gradient(ellipse at 30% 10%, rgba(125,211,252,0.08) 0%, transparent 60%)",
+    "radial-gradient(ellipse at 50% 30%, rgba(2,132,199,0.12) 0%, transparent 60%), radial-gradient(ellipse at 90% 70%, rgba(56,189,248,0.1) 0%, transparent 60%)",
   ];
 
   const gradients =

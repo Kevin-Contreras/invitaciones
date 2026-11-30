@@ -4,40 +4,40 @@
 
 @layer base {
   :root {
-    --color-gold-primary: #d4af37;
-    --color-gold-soft: #f5d76e;
-    --color-gold-deep: #b8860b;
-    --color-champagne: #f7e7ce;
-    --color-ivory: #fff8e7;
-    --color-beige-warm: #e8d8b8;
-    --color-brown-soft: #6b4f2a;
-    --color-brown-deep: #2a1e12;
-    --color-soft-black: #0b0a08;
-    --color-charcoal: #15130f;
+    --color-gold-primary: #38bdf8;
+    --color-gold-soft: #7dd3fc;
+    --color-gold-deep: #0284c7;
+    --color-champagne: #bae6fd;
+    --color-ivory: #f0f9ff;
+    --color-beige-warm: #e0f2fe;
+    --color-brown-soft: #0369a1;
+    --color-brown-deep: #082f49;
+    --color-soft-black: #030a16;
+    --color-charcoal: #07152b;
 
-    --bg-primary: #fff8e7;
-    --bg-secondary: #f7e7ce;
-    --text-primary: #2a1e12;
-    --text-secondary: #6b4f2a;
-    --text-muted: #8b6e4a;
-    --border-color: rgba(212, 175, 55, 0.3);
-    --card-bg: rgba(255, 248, 231, 0.8);
-    --card-border: rgba(212, 175, 55, 0.2);
-    --shadow-color: rgba(212, 175, 55, 0.12);
-    --glow-color: rgba(212, 175, 55, 0.15);
+    --bg-primary: #f0f9ff;
+    --bg-secondary: #e0f2fe;
+    --text-primary: #082f49;
+    --text-secondary: #0369a1;
+    --text-muted: #0284c7;
+    --border-color: rgba(56, 189, 248, 0.25);
+    --card-bg: rgba(240, 249, 255, 0.85);
+    --card-border: rgba(56, 189, 248, 0.2);
+    --shadow-color: rgba(56, 189, 248, 0.15);
+    --glow-color: rgba(56, 189, 248, 0.25);
   }
 
   .dark {
-    --bg-primary: #0b0a08;
-    --bg-secondary: #15130f;
-    --text-primary: #fff8e7;
-    --text-secondary: #f7e7ce;
-    --text-muted: #c4a882;
-    --border-color: rgba(212, 175, 55, 0.2);
-    --card-bg: rgba(21, 19, 15, 0.85);
-    --card-border: rgba(212, 175, 55, 0.15);
-    --shadow-color: rgba(0, 0, 0, 0.5);
-    --glow-color: rgba(212, 175, 55, 0.1);
+    --bg-primary: #030a16;
+    --bg-secondary: #07152b;
+    --text-primary: #f0f9ff;
+    --text-secondary: #bae6fd;
+    --text-muted: #7dd3fc;
+    --border-color: rgba(56, 189, 248, 0.25);
+    --card-bg: rgba(7, 21, 43, 0.85);
+    --card-border: rgba(56, 189, 248, 0.18);
+    --shadow-color: rgba(0, 0, 0, 0.6);
+    --glow-color: rgba(56, 189, 248, 0.15);
   }
 
   *,
@@ -80,7 +80,7 @@
   }
 
   ::selection {
-    background-color: rgba(212, 175, 55, 0.3);
+    background-color: rgba(56, 189, 248, 0.3);
     color: var(--text-primary);
   }
 
@@ -100,13 +100,14 @@
 }
 
 @layer components {
-  .gold-text {
+  .gold-text,
+  .celeste-text {
     background: linear-gradient(
       135deg,
-      #d4af37 0%,
-      #f5d76e 45%,
-      #d4af37 60%,
-      #b8860b 100%
+      #0284c7 0%,
+      #38bdf8 45%,
+      #7dd3fc 60%,
+      #0284c7 100%
     );
     background-size: 200% auto;
     -webkit-background-clip: text;
@@ -114,14 +115,15 @@
     background-clip: text;
   }
 
-  .gold-shimmer-text {
+  .gold-shimmer-text,
+  .celeste-shimmer-text {
     background: linear-gradient(
       90deg,
-      #b8860b 0%,
-      #d4af37 25%,
-      #f5d76e 50%,
-      #d4af37 75%,
-      #b8860b 100%
+      #0284c7 0%,
+      #38bdf8 25%,
+      #bae6fd 50%,
+      #38bdf8 75%,
+      #0284c7 100%
     );
     background-size: 200% auto;
     -webkit-background-clip: text;
@@ -142,7 +144,8 @@
     padding-right: clamp(1.25rem, 5vw, 3rem);
   }
 
-  .gold-divider {
+  .gold-divider,
+  .celeste-divider {
     height: 1px;
     background: linear-gradient(
       90deg,
@@ -150,7 +153,7 @@
       var(--color-gold-primary),
       transparent
     );
-    opacity: 0.5;
+    opacity: 0.6;
   }
 
   .ornament-line {
@@ -170,7 +173,7 @@
       var(--color-gold-primary),
       transparent
     );
-    opacity: 0.4;
+    opacity: 0.5;
   }
 }
 

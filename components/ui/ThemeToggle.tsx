@@ -20,7 +20,7 @@ export function ThemeToggle({ className }: ThemeToggleProps) {
     return (
       <div
         className={cn(
-          "h-9 w-9 rounded-full border border-[#D4AF37]/20",
+          "h-9 w-9 rounded-full border border-[#38BDF8]/20",
           className
         )}
         aria-hidden
@@ -35,10 +35,10 @@ export function ThemeToggle({ className }: ThemeToggleProps) {
       onClick={() => setTheme(isDark ? "light" : "dark")}
       className={cn(
         "relative flex h-9 w-9 items-center justify-center rounded-full",
-        "border border-[#D4AF37]/30 bg-[color:var(--card-bg)]",
-        "text-[#D4AF37] transition-all duration-300",
-        "hover:border-[#D4AF37]/60 hover:bg-[#D4AF37]/10",
-        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]",
+        "border border-[#38BDF8]/30 bg-[color:var(--card-bg)]",
+        "text-[#38BDF8] transition-all duration-300",
+        "hover:border-[#38BDF8]/60 hover:bg-[#38BDF8]/10",
+        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]",
         className
       )}
       aria-label={isDark ? "Activar modo claro" : "Activar modo oscuro"}

@@ -12,21 +12,29 @@ const config: Config = {
     extend: {
       colors: {
         gold: {
-          primary: "#D4AF37",
-          soft: "#F5D76E",
-          deep: "#B8860B",
-          champagne: "#F7E7CE",
+          primary: "#38BDF8",
+          soft: "#7DD3FC",
+          deep: "#0284C7",
+          champagne: "#BAE6FD",
         },
-        ivory: "#FFF8E7",
+        celeste: {
+          light: "#E0F2FE",
+          soft: "#BAE6FD",
+          primary: "#38BDF8",
+          vibrant: "#0EA5E9",
+          deep: "#0284C7",
+          dark: "#0369A1",
+        },
+        ivory: "#F0F9FF",
         beige: {
-          warm: "#E8D8B8",
+          warm: "#E0F2FE",
         },
         brown: {
-          soft: "#6B4F2A",
-          deep: "#2A1E12",
+          soft: "#0369A1",
+          deep: "#082F49",
         },
-        charcoal: "#15130F",
-        "soft-black": "#0B0A08",
+        charcoal: "#07152B",
+        "soft-black": "#030A16",
       },
       fontFamily: {
         serif: ["var(--font-playfair)", "Georgia", "serif"],
@@ -34,20 +42,20 @@ const config: Config = {
       },
       backgroundImage: {
         "gold-gradient":
-          "linear-gradient(135deg, #D4AF37 0%, #F5D76E 50%, #B8860B 100%)",
+          "linear-gradient(135deg, #0284C7 0%, #38BDF8 50%, #7DD3FC 100%)",
         "gold-shimmer":
-          "linear-gradient(90deg, transparent 0%, #F5D76E 50%, transparent 100%)",
+          "linear-gradient(90deg, transparent 0%, #7DD3FC 50%, transparent 100%)",
         "dark-luxury":
-          "linear-gradient(135deg, #0B0A08 0%, #15130F 50%, #1a1712 100%)",
+          "linear-gradient(135deg, #030A16 0%, #07152B 50%, #0B1E3B 100%)",
         "light-luxury":
-          "linear-gradient(135deg, #FFF8E7 0%, #F7E7CE 50%, #E8D8B8 100%)",
+          "linear-gradient(135deg, #F0F9FF 0%, #E0F2FE 50%, #BAE6FD 100%)",
       },
       boxShadow: {
-        "gold-soft": "0 4px 24px rgba(212, 175, 55, 0.15)",
-        "gold-glow": "0 0 32px rgba(212, 175, 55, 0.25)",
+        "gold-soft": "0 4px 24px rgba(56, 189, 248, 0.2)",
+        "gold-glow": "0 0 32px rgba(56, 189, 248, 0.35)",
         "dark-luxury": "0 8px 32px rgba(0, 0, 0, 0.6)",
-        "card-light": "0 2px 16px rgba(212, 175, 55, 0.1)",
-        "card-dark": "0 2px 16px rgba(0, 0, 0, 0.4)",
+        "card-light": "0 2px 16px rgba(56, 189, 248, 0.15)",
+        "card-dark": "0 2px 16px rgba(0, 0, 0, 0.5)",
       },
       animation: {
         shimmer: "shimmer 2.5s infinite linear",
@@ -65,8 +73,8 @@ const config: Config = {
           "50%": { transform: "translateY(-20px)", opacity: "1" },
         },
         pulseGold: {
-          "0%, 100%": { boxShadow: "0 0 0 0 rgba(212, 175, 55, 0)" },
-          "50%": { boxShadow: "0 0 0 8px rgba(212, 175, 55, 0.15)" },
+          "0%, 100%": { boxShadow: "0 0 0 0 rgba(56, 189, 248, 0)" },
+          "50%": { boxShadow: "0 0 0 8px rgba(56, 189, 248, 0.2)" },
         },
         gradientShift: {
           "0%, 100%": { backgroundPosition: "0% 50%" },

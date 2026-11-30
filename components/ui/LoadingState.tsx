@@ -28,7 +28,7 @@ export function LoadingState({
     >
       <div
         className={cn(
-          "animate-spin rounded-full border-[#D4AF37]/30 border-t-[#D4AF37]",
+          "animate-spin rounded-full border-[#38BDF8]/30 border-t-[#38BDF8]",
           spinnerSize[size]
         )}
         aria-hidden

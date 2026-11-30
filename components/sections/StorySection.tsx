@@ -19,8 +19,8 @@ function StoryCard({ item, index, isLeft }: StoryCardProps) {
             direction="right"
             className="hidden md:flex flex-1 justify-end"
           >
-            <article className="card-glass max-w-xs rounded-2xl p-6 text-right border border-[#D4AF37]/15 shadow-[0_2px_16px_rgba(212,175,55,0.07)]">
-              <span className="font-sans text-xs uppercase tracking-widest text-[#D4AF37]">
+            <article className="card-glass max-w-xs rounded-2xl p-6 text-right border border-[#38BDF8]/20 shadow-[0_2px_16px_rgba(56,189,248,0.1)]">
+              <span className="font-sans text-xs uppercase tracking-widest text-[#38BDF8]">
                 {item.year}
               </span>
               <h3 className="mt-1 font-serif text-lg font-semibold text-[color:var(--text-primary)]">
@@ -33,18 +33,18 @@ function StoryCard({ item, index, isLeft }: StoryCardProps) {
           </Reveal>
 
           <div className="relative mx-4 flex flex-col items-center" aria-hidden>
-            <div className="z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[#D4AF37] shadow-[0_0_20px_rgba(212,175,55,0.4)]">
-              <span className="font-sans text-xs font-bold text-[#2A1E12]">
+            <div className="z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[#38BDF8] shadow-[0_0_20px_rgba(56,189,248,0.45)]">
+              <span className="font-sans text-xs font-bold text-[#082F49]">
                 {index + 1}
               </span>
             </div>
-            <div className="absolute top-10 h-full w-px bg-gradient-to-b from-[#D4AF37]/50 to-transparent" />
+            <div className="absolute top-10 h-full w-px bg-gradient-to-b from-[#38BDF8]/50 to-transparent" />
           </div>
 
           <div className="flex-1 md:hidden">
             <Reveal delay={index * 0.12} direction="left">
-              <article className="card-glass rounded-2xl p-5 border border-[#D4AF37]/15">
-                <span className="font-sans text-xs uppercase tracking-widest text-[#D4AF37]">
+              <article className="card-glass rounded-2xl p-5 border border-[#38BDF8]/20">
+                <span className="font-sans text-xs uppercase tracking-widest text-[#38BDF8]">
                   {item.year}
                 </span>
                 <h3 className="mt-1 font-serif text-base font-semibold text-[color:var(--text-primary)]">
@@ -64,12 +64,12 @@ function StoryCard({ item, index, isLeft }: StoryCardProps) {
           <div className="hidden md:block flex-1" />
 
           <div className="relative mx-4 flex flex-col items-center" aria-hidden>
-            <div className="z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[#D4AF37] shadow-[0_0_20px_rgba(212,175,55,0.4)]">
-              <span className="font-sans text-xs font-bold text-[#2A1E12]">
+            <div className="z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[#38BDF8] shadow-[0_0_20px_rgba(56,189,248,0.45)]">
+              <span className="font-sans text-xs font-bold text-[#082F49]">
                 {index + 1}
               </span>
             </div>
-            <div className="absolute top-10 h-full w-px bg-gradient-to-b from-[#D4AF37]/50 to-transparent" />
+            <div className="absolute top-10 h-full w-px bg-gradient-to-b from-[#38BDF8]/50 to-transparent" />
           </div>
 
           <Reveal
@@ -77,8 +77,8 @@ function StoryCard({ item, index, isLeft }: StoryCardProps) {
             direction="left"
             className="flex-1"
           >
-            <article className="card-glass rounded-2xl p-6 border border-[#D4AF37]/15 shadow-[0_2px_16px_rgba(212,175,55,0.07)]">
-              <span className="font-sans text-xs uppercase tracking-widest text-[#D4AF37]">
+            <article className="card-glass rounded-2xl p-6 border border-[#38BDF8]/20 shadow-[0_2px_16px_rgba(56,189,248,0.1)]">
+              <span className="font-sans text-xs uppercase tracking-widest text-[#38BDF8]">
                 {item.year}
               </span>
               <h3 className="mt-1 font-serif text-lg font-semibold text-[color:var(--text-primary)]">

@@ -12,11 +12,11 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 const variantClasses = {
-  gold: "bg-[#D4AF37] text-[#2A1E12] hover:bg-[#F5D76E] shadow-[0_4px_16px_rgba(212,175,55,0.35)] hover:shadow-[0_6px_24px_rgba(212,175,55,0.5)] font-semibold",
+  gold: "bg-[#38BDF8] text-[#082F49] hover:bg-[#7DD3FC] shadow-[0_4px_16px_rgba(56,189,248,0.35)] hover:shadow-[0_6px_24px_rgba(56,189,248,0.5)] font-semibold",
   outline:
-    "border border-[#D4AF37]/50 text-[#D4AF37] hover:bg-[#D4AF37]/10 hover:border-[#D4AF37]",
+    "border border-[#38BDF8]/50 text-[#38BDF8] hover:bg-[#38BDF8]/10 hover:border-[#38BDF8]",
   ghost:
-    "text-[color:var(--text-secondary)] hover:text-[#D4AF37] hover:bg-[#D4AF37]/8",
+    "text-[color:var(--text-secondary)] hover:text-[#38BDF8] hover:bg-[#38BDF8]/8",
   danger:
     "bg-red-600/90 text-white hover:bg-red-600 shadow-[0_4px_16px_rgba(220,38,38,0.3)]",
 };
@@ -50,7 +50,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
         transition={{ duration: 0.15, ease: [0.25, 0.46, 0.45, 0.94] }}
         className={cn(
           "relative inline-flex items-center justify-center gap-2 font-sans transition-all duration-300",
-          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] focus-visible:ring-offset-2",
+          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] focus-visible:ring-offset-2",
           "disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed",
           variantClasses[variant],
           sizeClasses[size],

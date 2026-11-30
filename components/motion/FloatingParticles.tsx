@@ -60,7 +60,7 @@ export function FloatingParticles({
             top: `${p.y}%`,
             width: p.size,
             height: p.size,
-            background: `radial-gradient(circle, rgba(212,175,55,${p.opacity}) 0%, transparent 70%)`,
+            background: `radial-gradient(circle, rgba(56,189,248,${p.opacity}) 0%, transparent 70%)`,
           }}
           animate={{
             y: [-12, 12, -12],

@@ -34,9 +34,9 @@ const typeConfig = {
   },
   info: {
     icon: Info,
-    bg: "bg-[#15130F]/90 dark:bg-[#15130F]/95 border-[#D4AF37]/30",
-    text: "text-[#F7E7CE]",
-    icon_color: "text-[#D4AF37]",
+    bg: "bg-[#07152B]/90 dark:bg-[#07152B]/95 border-[#38BDF8]/30",
+    text: "text-[#BAE6FD]",
+    icon_color: "text-[#38BDF8]",
   },
 };
 

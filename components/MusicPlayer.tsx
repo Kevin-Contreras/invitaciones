@@ -59,10 +59,10 @@ export function MusicPlayer({
         onClick={togglePlay}
         className={cn(
           "group relative flex h-10 w-10 items-center justify-center rounded-full",
-          "border border-[#D4AF37]/30 bg-[color:var(--card-bg)] backdrop-blur-sm",
-          "text-[#D4AF37] shadow-[0_2px_12px_rgba(212,175,55,0.1)]",
-          "transition-all duration-300 hover:border-[#D4AF37]/60 hover:shadow-[0_4px_20px_rgba(212,175,55,0.2)]",
-          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]",
+          "border border-[#38BDF8]/30 bg-[color:var(--card-bg)] backdrop-blur-sm",
+          "text-[#38BDF8] shadow-[0_2px_12px_rgba(56,189,248,0.15)]",
+          "transition-all duration-300 hover:border-[#38BDF8]/60 hover:shadow-[0_4px_20px_rgba(56,189,248,0.25)]",
+          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]",
           className
         )}
         aria-label={playing ? "Pausar música" : "Reproducir música de fondo"}
@@ -96,7 +96,7 @@ export function MusicPlayer({
 
         {playing && (
           <span
-            className="absolute inset-0 rounded-full animate-ping border border-[#D4AF37]/20"
+            className="absolute inset-0 rounded-full animate-ping border border-[#38BDF8]/20"
             aria-hidden
           />
         )}

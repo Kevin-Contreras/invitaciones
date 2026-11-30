@@ -50,8 +50,8 @@ export function FooterSection() {
         className="absolute inset-0 z-0 pointer-events-none"
         aria-hidden
       >
-        <div className="h-px w-full bg-gradient-to-r from-transparent via-[#D4AF37]/25 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#D4AF37]/3 to-transparent" />
+        <div className="h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/25 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#38BDF8]/5 to-transparent" />
       </div>
 
       <div className="relative z-10 mx-auto max-w-2xl flex flex-col items-center gap-10 text-center">
@@ -120,7 +120,7 @@ export function FooterSection() {
           </p>
           <div className="flex items-center gap-2 text-xs text-[color:var(--text-muted)]">
             <span>Hecho con</span>
-            <Heart className="h-3 w-3 text-[#D4AF37]" aria-hidden />
+            <Heart className="h-3 w-3 text-[#38BDF8]" aria-hidden />
             <span>para una noche mágica</span>
           </div>
           <p className="font-sans text-xs text-[color:var(--text-muted)]/60">

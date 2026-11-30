@@ -50,7 +50,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
               transition={{ duration: 0.8, delay: 0.2, ease: [0.19, 1, 0.22, 1] }}
               className="flex flex-col items-center gap-1"
             >
-              <span className="font-sans text-xs uppercase tracking-[0.35em] text-[#D4AF37] font-semibold">
+              <span className="font-sans text-xs uppercase tracking-[0.35em] text-[#38BDF8] font-semibold">
                 Mis XV Años
               </span>
               <div className="gold-divider my-3 w-24" aria-hidden />
@@ -92,12 +92,12 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 1.4, duration: 0.6 }}
-                className="rounded-2xl border border-[#D4AF37]/20 bg-[#D4AF37]/5 px-6 py-3"
+                className="rounded-2xl border border-[#38BDF8]/20 bg-[#38BDF8]/5 px-6 py-3"
               >
                 <p className="font-sans text-sm text-[color:var(--text-muted)]">
                   Invitación especial para:
                 </p>
-                <p className="font-serif text-base font-semibold text-[#D4AF37]">
+                <p className="font-serif text-base font-semibold text-[#38BDF8]">
                   {guestName}
                 </p>
               </motion.div>
@@ -110,10 +110,10 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
             >
               <motion.button
                 onClick={handleOpen}
-                className="group relative overflow-hidden rounded-full bg-[#D4AF37] px-10 py-4 font-sans text-sm font-semibold text-[#2A1E12] shadow-[0_8px_32px_rgba(212,175,55,0.4)]"
+                className="group relative overflow-hidden rounded-full bg-[#38BDF8] px-10 py-4 font-sans text-sm font-semibold text-[#082F49] shadow-[0_8px_32px_rgba(56,189,248,0.4)]"
                 whileHover={{
                   scale: 1.04,
-                  boxShadow: "0 12px 40px rgba(212,175,55,0.55)",
+                  boxShadow: "0 12px 40px rgba(56,189,248,0.55)",
                 }}
                 whileTap={{ scale: 0.97 }}
                 transition={{ duration: 0.2 }}
@@ -138,7 +138,7 @@ export function OpeningScreen({ guestName, onOpen }: OpeningScreenProps) {
             aria-hidden
           >
             <motion.div
-              className="h-8 w-0.5 bg-gradient-to-b from-[#D4AF37]/50 to-transparent"
+              className="h-8 w-0.5 bg-gradient-to-b from-[#38BDF8]/50 to-transparent"
               animate={{ scaleY: [1, 0, 1] }}
               transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
             />

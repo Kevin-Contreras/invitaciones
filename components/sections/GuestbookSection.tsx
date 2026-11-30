@@ -41,11 +41,11 @@ function EntryCard({ entry, index }: EntryCardProps) {
         delay: index * 0.07,
         ease: [0.19, 1, 0.22, 1],
       }}
-      className="card-glass rounded-2xl p-5 border border-[#D4AF37]/12 shadow-[0_2px_12px_rgba(212,175,55,0.06)]"
+      className="card-glass rounded-2xl p-5 border border-[#38BDF8]/20 shadow-[0_2px_12px_rgba(56,189,248,0.08)]"
     >
       <div className="flex items-start gap-3">
         <div
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D4AF37]/15 text-[#D4AF37]"
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#38BDF8]/15 text-[#38BDF8]"
           aria-hidden
         >
           <span className="font-serif text-base font-semibold">
@@ -70,8 +70,8 @@ function EntryCard({ entry, index }: EntryCardProps) {
         </div>
       </div>
       <div className="mt-3 flex items-center gap-1.5 pl-12" aria-hidden>
-        <Heart className="h-3 w-3 text-[#D4AF37]/50" />
-        <div className="h-px flex-1 bg-gradient-to-r from-[#D4AF37]/20 to-transparent" />
+        <Heart className="h-3 w-3 text-[#38BDF8]/60" />
+        <div className="h-px flex-1 bg-gradient-to-r from-[#38BDF8]/30 to-transparent" />
       </div>
     </motion.article>
   );
@@ -141,7 +141,7 @@ export function GuestbookSection() {
         </Reveal>
 
         <Reveal delay={0.1} direction="up">
-          <div className="card-glass rounded-3xl p-7 border border-[#D4AF37]/15 shadow-[0_4px_32px_rgba(212,175,55,0.07)] mb-8">
+          <div className="card-glass rounded-3xl p-7 border border-[#38BDF8]/20 shadow-[0_4px_32px_rgba(56,189,248,0.1)] mb-8">
             <AnimatePresence mode="wait">
               {submitted ? (
                 <motion.div
@@ -161,9 +161,9 @@ export function GuestbookSection() {
                       stiffness: 220,
                       damping: 14,
                     }}
-                    className="flex h-14 w-14 items-center justify-center rounded-full bg-[#D4AF37]/15"
+                    className="flex h-14 w-14 items-center justify-center rounded-full bg-[#38BDF8]/15"
                   >
-                    <Heart className="h-6 w-6 text-[#D4AF37]" />
+                    <Heart className="h-6 w-6 text-[#38BDF8]" />
                   </motion.div>
                   <p className="font-serif text-lg font-semibold text-[color:var(--text-primary)]">
                     ¡Mensaje Publicado!

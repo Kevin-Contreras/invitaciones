@@ -78,13 +78,13 @@ export function RsvpSection() {
             <div className="gold-divider w-24" aria-hidden />
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-sm text-balance">
               Por favor confirma tu asistencia antes del{" "}
-              <strong className="text-[#D4AF37]">10 de Diciembre de 2026</strong>.
+              <strong className="text-[#38BDF8]">10 de Diciembre de 2026</strong>.
             </p>
           </div>
         </Reveal>
 
         <Reveal delay={0.1} direction="up">
-          <div className="card-glass rounded-3xl p-8 border border-[#D4AF37]/15 shadow-[0_4px_32px_rgba(212,175,55,0.08)]">
+          <div className="card-glass rounded-3xl p-8 border border-[#38BDF8]/20 shadow-[0_4px_32px_rgba(56,189,248,0.1)]">
             <AnimatePresence mode="wait">
               {state.status === "success" ? (
                 <motion.div
@@ -104,9 +104,9 @@ export function RsvpSection() {
                       stiffness: 200,
                       damping: 15,
                     }}
-                    className="flex h-16 w-16 items-center justify-center rounded-full bg-[#D4AF37]/15"
+                    className="flex h-16 w-16 items-center justify-center rounded-full bg-[#38BDF8]/15"
                   >
-                    <CheckCircle className="h-8 w-8 text-[#D4AF37]" />
+                    <CheckCircle className="h-8 w-8 text-[#38BDF8]" />
                   </motion.div>
                   <div className="flex flex-col gap-1.5">
                     <h3 className="font-serif text-xl font-semibold text-[color:var(--text-primary)]">
@@ -167,7 +167,7 @@ export function RsvpSection() {
                   <fieldset>
                     <legend className="mb-2 text-sm font-medium text-[color:var(--text-secondary)]">
                       ¿Asistirás a mis XV años?{" "}
-                      <span className="text-[#D4AF37]" aria-label="obligatorio">
+                      <span className="text-[#38BDF8]" aria-label="obligatorio">
                         *
                       </span>
                     </legend>
@@ -177,10 +177,10 @@ export function RsvpSection() {
                           key={opt.value}
                           className={cn(
                             "flex cursor-pointer items-center gap-3 rounded-xl border px-4 py-3 transition-all duration-200",
-                            "focus-within:ring-2 focus-within:ring-[#D4AF37]",
+                            "focus-within:ring-2 focus-within:ring-[#38BDF8]",
                             attendance === opt.value
-                              ? "border-[#D4AF37] bg-[#D4AF37]/10"
-                              : "border-[color:var(--border-color)] hover:border-[#D4AF37]/40"
+                              ? "border-[#38BDF8] bg-[#38BDF8]/10"
+                              : "border-[color:var(--border-color)] hover:border-[#38BDF8]/40"
                           )}
                         >
                           <input
@@ -195,13 +195,13 @@ export function RsvpSection() {
                             className={cn(
                               "h-3.5 w-3.5 rounded-full border-2 flex items-center justify-center shrink-0",
                               attendance === opt.value
-                                ? "border-[#D4AF37] bg-[#D4AF37]"
+                                ? "border-[#38BDF8] bg-[#38BDF8]"
                                 : "border-[color:var(--border-color)]"
                             )}
                             aria-hidden
                           >
                             {attendance === opt.value && (
-                              <span className="h-1.5 w-1.5 rounded-full bg-[#2A1E12]" />
+                              <span className="h-1.5 w-1.5 rounded-full bg-[#082F49]" />
                             )}
                           </span>
                           <span className="text-sm text-[color:var(--text-primary)]">
@@ -223,7 +223,7 @@ export function RsvpSection() {
                         htmlFor="guestCount"
                         className="text-sm font-medium text-[color:var(--text-secondary)]"
                       >
-                        <Users className="inline h-3.5 w-3.5 mr-1 text-[#D4AF37]" aria-hidden />
+                        <Users className="inline h-3.5 w-3.5 mr-1 text-[#38BDF8]" aria-hidden />
                         Número de Invitados
                       </label>
                       <div className="flex items-center gap-3">
@@ -232,7 +232,7 @@ export function RsvpSection() {
                           onClick={() =>
                             setGuestCount((v) => Math.max(1, v - 1))
                           }
-                          className="flex h-10 w-10 items-center justify-center rounded-xl border border-[color:var(--border-color)] text-[color:var(--text-primary)] hover:border-[#D4AF37]/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+                          className="flex h-10 w-10 items-center justify-center rounded-xl border border-[color:var(--border-color)] text-[color:var(--text-primary)] hover:border-[#38BDF8]/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
                           aria-label="Disminuir número de invitados"
                         >
                           −
@@ -245,7 +245,7 @@ export function RsvpSection() {
                           onClick={() =>
                             setGuestCount((v) => Math.min(5, v + 1))
                           }
-                          className="flex h-10 w-10 items-center justify-center rounded-xl border border-[color:var(--border-color)] text-[color:var(--text-primary)] hover:border-[#D4AF37]/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+                          className="flex h-10 w-10 items-center justify-center rounded-xl border border-[color:var(--border-color)] text-[color:var(--text-primary)] hover:border-[#38BDF8]/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
                           aria-label="Aumentar número de invitados"
                         >
                           +

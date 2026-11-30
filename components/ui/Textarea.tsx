@@ -36,7 +36,7 @@ export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(
           >
             {label}
             {props.required && (
-              <span className="ml-1 text-[#D4AF37]" aria-label="obligatorio">
+              <span className="ml-1 text-[#38BDF8]" aria-label="obligatorio">
                 *
               </span>
             )}
@@ -62,10 +62,10 @@ export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(
             "w-full resize-none rounded-xl border bg-[color:var(--card-bg)] px-4 py-3 text-sm",
             "text-[color:var(--text-primary)] placeholder:text-[color:var(--text-muted)]",
             "transition-all duration-200",
-            "focus:outline-none focus:ring-2 focus:ring-[#D4AF37]/50 focus:border-[#D4AF37]",
+            "focus:outline-none focus:ring-2 focus:ring-[#38BDF8]/50 focus:border-[#38BDF8]",
             error
               ? "border-red-500/70 focus:ring-red-500/30"
-              : "border-[color:var(--border-color)] hover:border-[#D4AF37]/40",
+              : "border-[color:var(--border-color)] hover:border-[#38BDF8]/40",
             className
           )}
           aria-invalid={!!error}

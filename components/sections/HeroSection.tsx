@@ -20,8 +20,8 @@ export function HeroSection() {
       <FloatingParticles count={22} className="z-0" />
 
       <div className="absolute inset-0 z-0" aria-hidden>
-        <div className="absolute left-0 top-0 h-px w-full bg-gradient-to-r from-transparent via-[#D4AF37]/30 to-transparent" />
-        <div className="absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-[#D4AF37]/30 to-transparent" />
+        <div className="absolute left-0 top-0 h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/30 to-transparent" />
+        <div className="absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/30 to-transparent" />
       </div>
 
       <div className="relative z-10 flex flex-col items-center gap-8 text-center max-w-4xl mx-auto">
@@ -31,7 +31,7 @@ export function HeroSection() {
           transition={{ duration: 0.8, delay: 0.2, ease: [0.19, 1, 0.22, 1] }}
           className="flex flex-col items-center gap-3"
         >
-          <span className="font-sans text-xs uppercase tracking-[0.4em] text-[#D4AF37] font-semibold">
+          <span className="font-sans text-xs uppercase tracking-[0.4em] text-[#38BDF8] font-semibold">
             Mis XV Años
           </span>
           <div className="gold-divider w-16" aria-hidden />
@@ -58,7 +58,7 @@ export function HeroSection() {
 
         <Reveal delay={0.7} direction="up">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto my-2">
-            <div className="card-glass rounded-2xl p-4 border border-[#D4AF37]/15">
+            <div className="card-glass rounded-2xl p-4 border border-[#38BDF8]/20">
               <span className="font-sans text-[11px] uppercase tracking-wider text-[color:var(--text-muted)] block mb-1">
                 Mis Padres
               </span>
@@ -66,7 +66,7 @@ export function HeroSection() {
                 {quinceanera.parents}
               </p>
             </div>
-            <div className="card-glass rounded-2xl p-4 border border-[#D4AF37]/15">
+            <div className="card-glass rounded-2xl p-4 border border-[#38BDF8]/20">
               <span className="font-sans text-[11px] uppercase tracking-wider text-[color:var(--text-muted)] block mb-1">
                 Mis Padrinos
               </span>
@@ -81,7 +81,7 @@ export function HeroSection() {
           <div className="flex flex-col items-center gap-4">
             <div className="gold-divider w-32" aria-hidden />
             <div className="flex flex-col items-center gap-1.5">
-              <p className="font-sans text-sm font-medium uppercase tracking-[0.25em] text-[#D4AF37]">
+              <p className="font-sans text-sm font-medium uppercase tracking-[0.25em] text-[#38BDF8]">
                 {event.recepcion.day}, {new Date(event.recepcion.date).toLocaleDateString("es-ES", {
                   day: "numeric",
                   month: "long",
@@ -116,8 +116,8 @@ export function HeroSection() {
         transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
         aria-hidden
       >
-        <div className="h-10 w-5 rounded-full border border-[#D4AF37]/30 flex items-start justify-center pt-1.5">
-          <div className="h-2.5 w-0.5 rounded-full bg-[#D4AF37]/60" />
+        <div className="h-10 w-5 rounded-full border border-[#38BDF8]/30 flex items-start justify-center pt-1.5">
+          <div className="h-2.5 w-0.5 rounded-full bg-[#38BDF8]/60" />
         </div>
       </motion.div>
     </section>

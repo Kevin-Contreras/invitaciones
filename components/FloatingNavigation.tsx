@@ -82,18 +82,18 @@ export function FloatingNavigation() {
                       onClick={() => scrollTo(item.id)}
                       className={cn(
                         "flex items-center gap-2 rounded-xl px-3 py-2 text-left text-xs transition-all duration-200",
-                        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]",
+                        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]",
                         active === item.id
-                          ? "bg-[#D4AF37] text-[#2A1E12] font-semibold"
-                          : "text-[color:var(--text-secondary)] hover:bg-[#D4AF37]/10 hover:text-[#D4AF37]"
+                          ? "bg-[#38BDF8] text-[#082F49] font-semibold"
+                          : "text-[color:var(--text-secondary)] hover:bg-[#38BDF8]/10 hover:text-[#38BDF8]"
                       )}
                     >
                       <span
                         className={cn(
                           "h-1.5 w-1.5 rounded-full shrink-0",
                           active === item.id
-                            ? "bg-[#2A1E12]"
-                            : "bg-[#D4AF37]/50"
+                            ? "bg-[#082F49]"
+                            : "bg-[#38BDF8]/50"
                         )}
                         aria-hidden
                       />
@@ -109,11 +109,11 @@ export function FloatingNavigation() {
               className={cn(
                 "card-glass flex h-9 w-9 items-center justify-center rounded-full",
                 "shadow-[0_4px_16px_rgba(0,0,0,0.25)] transition-all duration-300",
-                "border border-[#D4AF37]/30 text-[#D4AF37]",
-                "hover:border-[#D4AF37]/60 hover:shadow-[0_4px_20px_rgba(212,175,55,0.2)]",
-                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+                "border border-[#38BDF8]/30 text-[#38BDF8]",
+                "hover:border-[#38BDF8]/60 hover:shadow-[0_4px_20px_rgba(56,189,248,0.25)]",
+                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
               )}
-              aria-label={expanded ? "Tutup menu navigasi" : "Buka menu navigasi"}
+              aria-label={expanded ? "Cerrar menú de navegación" : "Abrir menú de navegación"}
               aria-expanded={expanded}
             >
               <motion.div
@@ -141,8 +141,8 @@ export function FloatingNavigation() {
                     className={cn(
                       "rounded-full transition-all duration-300",
                       active === item.id
-                        ? "h-1.5 w-4 bg-[#D4AF37]"
-                        : "h-1.5 w-1.5 bg-[#D4AF37]/30 group-hover:bg-[#D4AF37]/60"
+                        ? "h-1.5 w-4 bg-[#38BDF8]"
+                        : "h-1.5 w-1.5 bg-[#38BDF8]/30 group-hover:bg-[#38BDF8]/60"
                     )}
                     layoutId={`nav-dot-${item.id}`}
                   />

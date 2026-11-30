@@ -23,11 +23,11 @@ function AccountCard() {
   }
 
   return (
-    <div className="card-glass rounded-3xl border border-[#D4AF37]/15 overflow-hidden shadow-[0_4px_32px_rgba(212,175,55,0.08)]">
-      <div className="bg-gradient-to-br from-[#D4AF37]/10 to-transparent p-6 pb-4 border-b border-[#D4AF37]/10">
+    <div className="card-glass rounded-3xl border border-[#38BDF8]/20 overflow-hidden shadow-[0_4px_32px_rgba(56,189,248,0.1)]">
+      <div className="bg-gradient-to-br from-[#38BDF8]/15 to-transparent p-6 pb-4 border-b border-[#38BDF8]/15">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#D4AF37]/15">
-            <Gift className="h-5 w-5 text-[#D4AF37]" aria-hidden />
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#38BDF8]/15">
+            <Gift className="h-5 w-5 text-[#38BDF8]" aria-hidden />
           </div>
           <div>
             <p className="font-sans text-xs uppercase tracking-widest text-[color:var(--text-muted)]">
@@ -55,17 +55,17 @@ function AccountCard() {
             Número de Cuenta / CLABE
           </p>
           <div className="flex items-center gap-3">
-            <p className="font-mono text-xl font-bold tracking-widest text-[#D4AF37]">
+            <p className="font-mono text-xl font-bold tracking-widest text-[#38BDF8]">
               {gift.accountNumber}
             </p>
             <motion.button
               onClick={() => handleCopy(gift.accountNumber, "number")}
               className={cn(
                 "flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border transition-all duration-300",
-                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]",
+                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]",
                 copied === "number"
                   ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-400"
-                  : "border-[#D4AF37]/30 text-[#D4AF37] hover:bg-[#D4AF37]/10 hover:border-[#D4AF37]/60"
+                  : "border-[#38BDF8]/30 text-[#38BDF8] hover:bg-[#38BDF8]/10 hover:border-[#38BDF8]/60"
               )}
               whileTap={{ scale: 0.9 }}
               aria-label={

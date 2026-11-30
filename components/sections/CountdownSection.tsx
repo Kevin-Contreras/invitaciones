@@ -46,8 +46,8 @@ export function CountdownSection() {
       aria-label="Cuenta regresiva para mis XV años"
     >
       <div className="absolute inset-0 pointer-events-none" aria-hidden>
-        <div className="h-px w-full bg-gradient-to-r from-transparent via-[#D4AF37]/20 to-transparent" />
-        <div className="absolute bottom-0 h-px w-full bg-gradient-to-r from-transparent via-[#D4AF37]/20 to-transparent" />
+        <div className="h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/20 to-transparent" />
+        <div className="absolute bottom-0 h-px w-full bg-gradient-to-r from-transparent via-[#38BDF8]/20 to-transparent" />
       </div>
 
       <div className="mx-auto max-w-4xl">
@@ -69,7 +69,7 @@ export function CountdownSection() {
         {isExpired ? (
           <Reveal direction="up">
             <div className="text-center py-12">
-              <p className="font-serif text-2xl italic text-[#D4AF37]">
+              <p className="font-serif text-2xl italic text-[#38BDF8]">
                 ¡El gran día de mis XV años ha llegado!
               </p>
               <p className="mt-2 font-sans text-sm text-[color:var(--text-muted)]">
@@ -82,7 +82,7 @@ export function CountdownSection() {
             <CountdownCard value={days} label="Días" delay={0} />
             <Reveal delay={0.15}>
               <span
-                className="font-serif text-2xl font-bold text-[#D4AF37]/50 pb-2 self-center"
+                className="font-serif text-2xl font-bold text-[#38BDF8]/50 pb-2 self-center"
                 aria-hidden
               >
                 :
@@ -91,7 +91,7 @@ export function CountdownSection() {
             <CountdownCard value={hours} label="Horas" delay={0.1} />
             <Reveal delay={0.25}>
               <span
-                className="font-serif text-2xl font-bold text-[#D4AF37]/50 pb-2 self-center"
+                className="font-serif text-2xl font-bold text-[#38BDF8]/50 pb-2 self-center"
                 aria-hidden
               >
                 :
@@ -100,7 +100,7 @@ export function CountdownSection() {
             <CountdownCard value={minutes} label="Minutos" delay={0.2} />
             <Reveal delay={0.35}>
               <span
-                className="font-serif text-2xl font-bold text-[#D4AF37]/50 pb-2 self-center"
+                className="font-serif text-2xl font-bold text-[#38BDF8]/50 pb-2 self-center"
                 aria-hidden
               >
                 :
